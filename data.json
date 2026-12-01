@@ -1,1 +1,3572 @@
-{"updatedAt":"2026-12-01T08:16:29.304939Z","teams":{"1":{"abbrev":"DC","calendarName":"DO","espnId":1,"espnName":"Dallas Cowboys","owner":"Daniel Di Giovanni","seed":7},"10":{"abbrev":"NOLA","calendarName":"João novo","espnId":10,"espnName":"Saints","owner":"Joao Mesquita","seed":9},"11":{"abbrev":"NTM","calendarName":"Nayla","espnId":11,"espnName":"NaylaTM","owner":"Nayla Tavares","seed":11},"12":{"abbrev":"TFC","calendarName":"Breno","espnId":12,"espnName":"Tinoco FC","owner":"Breno Tinoco","seed":12},"2":{"abbrev":"TN","calendarName":"Lucas","espnId":2,"espnName":"TENNESSEE","owner":"Lucas Coelho","seed":2},"3":{"abbrev":"JAG2","calendarName":"Fabinho","espnId":3,"espnName":"Jaguars Champions","owner":"Fabio De Osti","seed":1},"4":{"abbrev":"TM4","calendarName":"Marcos","espnId":4,"espnName":"Tampa Bay Badidas","owner":"Marcos Szrajer","seed":6},"5":{"abbrev":"DBl","calendarName":"Henrique","espnId":5,"espnName":"Davai blyat","owner":"Henrique Bovolenta","seed":10},"6":{"abbrev":"KNO3","calendarName":"Coto","espnId":6,"espnName":"Skynet - Genesis","owner":"Rafael Nespeche","seed":5},"7":{"abbrev":"TB","calendarName":"Leandro","espnId":7,"espnName":"BUCCS","owner":"Leandro Telles","seed":8},"8":{"abbrev":"TM8","calendarName":"Thiago","espnId":8,"espnName":"Djow's Team","owner":"Thiago Ruiz","seed":4},"9":{"abbrev":"JJ","calendarName":"Joao Justo","espnId":9,"espnName":"LaPorta dos Desesperados","owner":"joao justo","seed":3}},"history":[{"champion":"TENNESSEE","second":"Dallas Cowboys","standings":[{"rank":1,"record":"11-3-0","team":"TENNESSEE"},{"rank":2,"record":"7-7-0","team":"Dallas Cowboys"},{"rank":3,"record":"7-7-0","team":"Jaguars Fodex"},{"rank":4,"record":"7-7-0","team":"Madai Cotonera"},{"rank":5,"record":"6-8-0","team":"PLUM"},{"rank":6,"record":"6-8-0","team":"Packers"},{"rank":7,"record":"6-8-0","team":"DoniAndaime"},{"rank":8,"record":"6-8-0","team":"Buccs"}],"third":"Jaguars Fodex","year":2012},{"champion":"Dallas Cowboys","second":"Djow's Team","standings":[{"rank":1,"record":"8-6-0","team":"Dallas Cowboys"},{"rank":2,"record":"10-4-0","team":"Djow's Team"},{"rank":3,"record":"9-5-0","team":"Jaguars Fodex"},{"rank":4,"record":"12-2-0","team":"Packers"},{"rank":5,"record":"7-7-0","team":"Madai Cotonera"},{"rank":6,"record":"7-7-0","team":"Buccs"},{"rank":7,"record":"6-8-0","team":"TENNESSEE"},{"rank":8,"record":"4-10-0","team":"PLUM"},{"rank":9,"record":"4-10-0","team":"DoniAndaime"},{"rank":10,"record":"3-11-0","team":"Evil Empire"}],"third":"Jaguars Fodex","year":2013},{"champion":"Jacksonville Jaguars","second":"Djow's Team","standings":[{"rank":1,"record":"9-5-0","team":"Jacksonville Jaguars"},{"rank":2,"record":"9-5-0","team":"Djow's Team"},{"rank":3,"record":"8-6-0","team":"PACKERS"},{"rank":4,"record":"9-5-0","team":"Buccs"},{"rank":5,"record":"6-8-0","team":"Madai Cotonera"},{"rank":6,"record":"7-7-0","team":"Rhinos"},{"rank":7,"record":"6-8-0","team":"Gooooo Pats"},{"rank":8,"record":"6-8-0","team":"TENNESSEE Jaguars"},{"rank":9,"record":"5-9-0","team":"Dallas Buccaneers"},{"rank":10,"record":"5-9-0","team":"NY Giants"}],"third":"PACKERS","year":2014},{"champion":"Dallas Cowboys","second":"Rhinos","standings":[{"rank":1,"record":"8-6-0","team":"Dallas Cowboys"},{"rank":2,"record":"9-5-0","team":"Rhinos"},{"rank":3,"record":"9-5-0","team":"NY DOLAR"},{"rank":4,"record":"8-6-0","team":"Madai Cotonera"},{"rank":5,"record":"5-9-0","team":"Jacksonville Jaguars"},{"rank":6,"record":"7-7-0","team":"Gooooo Pats"},{"rank":7,"record":"8-6-0","team":"TENNESSEE"},{"rank":8,"record":"8-6-0","team":"Djow's Team"},{"rank":9,"record":"4-10-0","team":"PACKERS"},{"rank":10,"record":"4-10-0","team":"Buccs"}],"third":"NY DOLAR","year":2015},{"champion":"Dallas Cowboys","second":"Madai Cotonera","standings":[{"rank":1,"record":"10-4-0","team":"Dallas Cowboys"},{"rank":2,"record":"11-3-0","team":"Madai Cotonera"},{"rank":3,"record":"9-5-0","team":"PACKERS"},{"rank":4,"record":"7-7-0","team":"TENNESSEE"},{"rank":5,"record":"6-8-0","team":"Go Pats e fumo cachorrao"},{"rank":6,"record":"7-7-0","team":"Djow's Team"},{"rank":7,"record":"6-8-0","team":"NY GIANT VOLTOU A DORMIR"},{"rank":8,"record":"5-9-0","team":"Jacksonville Jaguars"},{"rank":9,"record":"5-9-0","team":"Rhinos"},{"rank":10,"record":"4-10-0","team":"Buccs"}],"third":"PACKERS","year":2016},{"champion":"Go Pats e fumo cachorrao","second":"Djow's Team","standings":[{"rank":1,"record":"8-6-0","team":"Go Pats e fumo cachorrao"},{"rank":2,"record":"10-4-0","team":"Djow's Team"},{"rank":3,"record":"10-4-0","team":"Dallas Cowboys"},{"rank":4,"record":"9-5-0","team":"Buccs"},{"rank":5,"record":"7-7-0","team":"Rhinos"},{"rank":6,"record":"7-7-0","team":"Madai Cotonera"},{"rank":7,"record":"6-8-0","team":"TENNESSEE"},{"rank":8,"record":"6-8-0","team":"Renegados Team Jags"},{"rank":9,"record":"5-9-0","team":"PACKERS"},{"rank":10,"record":"2-12-0","team":"Giantao Campiao"}],"third":"Dallas Cowboys","year":2017},{"champion":"Djow's Team","second":"Dallas Cowboys","standings":[{"rank":1,"record":"9-5-0","team":"Djow's Team"},{"rank":2,"record":"10-4-0","team":"Dallas Cowboys"},{"rank":3,"record":"9-5-0","team":"PACKERS"},{"rank":4,"record":"8-6-0","team":"Madai Cotonera"},{"rank":5,"record":"7-7-0","team":"TENNESSEE"},{"rank":6,"record":"7-7-0","team":"Rhinos"},{"rank":7,"record":"5-9-0","team":"Renegados Team Jags"},{"rank":8,"record":"7-7-0","team":"Pimpaco"},{"rank":9,"record":"5-9-0","team":"Go Pats e fumo cachorrao"},{"rank":10,"record":"3-11-0","team":"Buccs"}],"third":"PACKERS","year":2018},{"champion":"Djow's Team","second":"PACKERS","standings":[{"rank":1,"record":"9-5-0","team":"Djow's Team"},{"rank":2,"record":"9-5-0","team":"PACKERS"},{"rank":3,"record":"10-4-0","team":"Go Patssss"},{"rank":4,"record":"10-4-0","team":"Buccs"},{"rank":5,"record":"8-6-0","team":"TENNESSEE"},{"rank":6,"record":"8-6-0","team":"Dallas Cowboys"},{"rank":7,"record":"6-8-0","team":"Rhinos"},{"rank":8,"record":"5-9-0","team":"Bigodito Team"},{"rank":9,"record":"4-10-0","team":"Pimpaco"},{"rank":10,"record":"1-13-0","team":"Madai Cotonera"}],"third":"Go Patssss","year":2019},{"champion":"Djow's Team","second":"Dallas Cowboys","standings":[{"rank":1,"record":"12-2-0","team":"Djow's Team"},{"rank":2,"record":"9-5-0","team":"Dallas Cowboys"},{"rank":3,"record":"8-6-0","team":"Pimpaco"},{"rank":4,"record":"9-5-0","team":"Rhinos"},{"rank":5,"record":"5-9-0","team":"PACKERS"},{"rank":6,"record":"6-8-0","team":"Mundo Bita Football Team"},{"rank":7,"record":"8-6-0","team":"Chegado's Team"},{"rank":8,"record":"7-7-0","team":"Go Patssss"},{"rank":9,"record":"5-9-0","team":"Buccs"},{"rank":10,"record":"1-13-0","team":"TENNESSEE"}],"third":"Pimpaco","year":2020},{"champion":"Dallas Cowboys","second":"Mintor2022","standings":[{"rank":1,"record":"9-6-0","team":"Dallas Cowboys"},{"rank":2,"record":"10-5-0","team":"Mintor2022"},{"rank":3,"record":"9-6-0","team":"Go Patssss"},{"rank":4,"record":"9-6-0","team":"Chegado's Team"},{"rank":5,"record":"8-7-0","team":"BUCCS"},{"rank":6,"record":"8-7-0","team":"TENNESSEE"},{"rank":7,"record":"6-9-0","team":"PACKERS"},{"rank":8,"record":"7-8-0","team":"Pimpaco"},{"rank":9,"record":"5-10-0","team":"Djow's Team"},{"rank":10,"record":"4-11-0","team":"Rhinos"}],"third":"Go Patssss","year":2021},{"champion":"Rhinos","second":"PACKERS","standings":[{"rank":1,"record":"10-5-0","team":"Rhinos"},{"rank":2,"record":"8-7-0","team":"PACKERS"},{"rank":3,"record":"11-4-0","team":"TENNESSEE"},{"rank":4,"record":"10-5-0","team":"Dallas Cowboys"},{"rank":5,"record":"7-8-0","team":"Duvvvvaaaalllll"},{"rank":6,"record":"8-7-0","team":"Djow's Team"},{"rank":7,"record":"7-8-0","team":"CUMPADRE"},{"rank":8,"record":"6-9-0","team":"Go Patssss"},{"rank":9,"record":"5-10-0","team":"Pimpaco"},{"rank":10,"record":"3-12-0","team":"BUCCS"}],"third":"TENNESSEE","year":2022},{"champion":"Rhinos","second":"Go Patssss","standings":[{"rank":1,"record":"11-4-0","team":"Rhinos"},{"rank":2,"record":"9-6-0","team":"Go Patssss"},{"rank":3,"record":"7-8-0","team":"TENNESSEE"},{"rank":4,"record":"9-6-0","team":"Dallas Cowboys"},{"rank":5,"record":"7-8-0","team":"Jaguars"},{"rank":6,"record":"7-8-0","team":"PACKERS BFL CHAMPIONS 2022"},{"rank":7,"record":"7-8-0","team":"Djow's Team"},{"rank":8,"record":"7-8-0","team":"BUCCS"},{"rank":9,"record":"6-9-0","team":"Pimpaco"},{"rank":10,"record":"5-10-0","team":"PEUGEOT 207"}],"third":"TENNESSEE","year":2023},{"champion":"Dallas Cowboys","second":"Jaguars","standings":[{"rank":1,"record":"10-5-0","team":"Dallas Cowboys"},{"rank":2,"record":"10-5-0","team":"Jaguars"},{"rank":3,"record":"12-3-0","team":"Go Patssss"},{"rank":4,"record":"10-5-0","team":"PACKERS BFL CHAMPIONS 2022"},{"rank":5,"record":"6-9-0","team":"TENNESSEE"},{"rank":6,"record":"6-9-0","team":"X"},{"rank":7,"record":"9-6-0","team":"Djow's Team"},{"rank":8,"record":"8-7-0","team":"Pimpaco"},{"rank":9,"record":"3-12-0","team":"BUCCS"},{"rank":10,"record":"1-14-0","team":"Rhinos"}],"third":"Go Patssss","year":2024},{"champion":"Jaguars","second":"TENNESSEE","standings":[{"rank":1,"record":"9-6-0","team":"Jaguars"},{"rank":2,"record":"9-6-0","team":"TENNESSEE"},{"rank":3,"record":"9-6-0","team":"Go Patssss"},{"rank":4,"record":"12-3-0","team":"Djow's Team"},{"rank":5,"record":"7-8-0","team":"CHAMPIONS DOGS"},{"rank":6,"record":"7-8-0","team":"Tampa Bay Badidas"},{"rank":7,"record":"8-7-0","team":"Sai Zica"},{"rank":8,"record":"8-7-0","team":"Pimpaco"},{"rank":9,"record":"3-12-0","team":"BUCCS"},{"rank":10,"record":"3-12-0","team":"Rhinos"}],"third":"Go Patssss","year":2025}],"managers":{"amintore":{"displayName":"Amintore","notes":"Jogou 2012-2017, saiu da liga em 2017","status":"departed","teamNames":["DoniAndaime","NY Giants","NY DOLAR","NY GIANT VOLTOU A DORMIR","Giantao Campiao"]},"anselmo":{"displayName":"Anselmo","notes":"Entrou em 2014 no lugar do Plum, jogou até 2025, saiu em 2026","status":"departed","teamNames":["Rhinos"]},"breno":{"currentTeam":"Tinoco FC","displayName":"Breno","notes":"Entrou na liga em 2026","realName":"Breno Tinoco","status":"current","teamNames":["Tinoco FC"]},"cachorrao":{"displayName":"Cachorrão","notes":"Membro tradicional da liga (2012-2024), saiu antes da temporada 2025","status":"departed","teamNames":["Packers","PACKERS","PACKERS BFL CHAMPIONS 2022"]},"coto":{"currentTeam":"Skynet - Genesis","displayName":"Coto","realName":"Rafael Nespeche","status":"current","teamNames":["Madai Cotonera","Mundo Bita Football Team","Mintor2022","CUMPADRE","PEUGEOT 207","X","CHAMPIONS DOGS"]},"do":{"currentTeam":"Dallas Cowboys","displayName":"DO","realName":"Daniel Di Giovanni","status":"current","teamNames":["Dallas Cowboys","Dallas Buccaneers","Sai Zica"]},"fabinho":{"currentTeam":"Jaguars Champions","displayName":"Fabinho","realName":"Fabio De Osti","status":"current","teamNames":["Jaguars Fodex","Jacksonville Jaguars","Renegados Team Jags","Bigodito Team","Chegado's Team","Duvvvvaaaalllll","Jaguars"]},"henrique":{"currentTeam":"Davai blyat","displayName":"Henrique","notes":"Entrou na liga em 2026","realName":"Henrique Bovolenta","status":"current","teamNames":["Davai blyat"]},"joao-justo":{"currentTeam":"LaPorta dos Desesperados","displayName":"Joao Justo","realName":"joao justo","status":"current","teamNames":["Evil Empire","Gooooo Pats","Go Pats e fumo cachorrao","Go Patssss"]},"joao-novo":{"currentTeam":"Saints","displayName":"João novo","notes":"Entrou na liga em 2026","realName":"Joao Mesquita","status":"current","teamNames":["Saints"]},"leandro":{"currentTeam":"BUCCS","displayName":"Leandro","realName":"Leandro Telles","status":"current","teamNames":["BUCCS","Buccs"]},"lucas":{"currentTeam":"TENNESSEE","displayName":"Lucas","realName":"Lucas Coelho","status":"current","teamNames":["TENNESSEE","TENNESSEE Jaguars"]},"manoel":{"displayName":"Manoel","notes":"Jogou 2018-2025, saiu em 2026","status":"departed","teamNames":["Pimpaco"]},"marcos":{"currentTeam":"Tampa Bay Badidas","displayName":"Marcos","notes":"Entrou na liga em 2025","realName":"Marcos Szrajer","status":"current","teamNames":["Tampa Bay Badidas"]},"nayla":{"currentTeam":"NaylaTM","displayName":"Nayla","notes":"Entrou na liga em 2026","realName":"Nayla Tavares","status":"current","teamNames":["NaylaTM"]},"plum":{"displayName":"Plum","notes":"Jogou 2012-2013, identidade não lembrada pelo grupo","status":"departed","teamNames":["PLUM"]},"thiago":{"currentTeam":"Djow's Team","displayName":"Thiago","realName":"Thiago Ruiz","status":"current","teamNames":["Djow's Team"]}},"weeks":[{"week":1,"games":[{"home":11,"away":8,"homeScore":105.24,"awayScore":140.56,"winner":"AWAY"},{"home":2,"away":3,"homeScore":126.32,"awayScore":102.3,"winner":"HOME"},{"home":4,"away":10,"homeScore":70.51,"awayScore":72.11,"winner":"AWAY"},{"home":12,"away":9,"homeScore":79.03,"awayScore":104.11,"winner":"AWAY"},{"home":5,"away":6,"homeScore":123.69,"awayScore":92.68,"winner":"HOME"},{"home":7,"away":1,"homeScore":119.82,"awayScore":200.69,"winner":"AWAY"}],"capturedAt":"2026-11-30T08:34:18.203Z"},{"week":2,"games":[{"home":12,"away":3,"homeScore":71.56,"awayScore":131.28,"winner":"AWAY"},{"home":6,"away":7,"homeScore":76.16,"awayScore":111.01,"winner":"AWAY"},{"home":11,"away":2,"homeScore":116.66,"awayScore":120.03,"winner":"AWAY"},{"home":4,"away":1,"homeScore":108.43,"awayScore":104.53,"winner":"HOME"},{"home":8,"away":10,"homeScore":93.4,"awayScore":112.33,"winner":"AWAY"},{"home":5,"away":9,"homeScore":122.06,"awayScore":107.02,"winner":"HOME"}],"capturedAt":"2026-11-30T08:34:18.203Z"},{"week":3,"games":[{"home":6,"away":8,"homeScore":109.82,"awayScore":114.39,"winner":"AWAY"},{"home":4,"away":9,"homeScore":87.06,"awayScore":75.13,"winner":"HOME"},{"home":11,"away":10,"homeScore":95.18,"awayScore":98.18,"winner":"AWAY"},{"home":7,"away":12,"homeScore":93.83,"awayScore":85.5,"winner":"HOME"},{"home":3,"away":5,"homeScore":129.7,"awayScore":108.77,"winner":"HOME"},{"home":1,"away":2,"homeScore":137.66,"awayScore":102.03,"winner":"HOME"}],"capturedAt":"2026-11-30T08:34:18.203Z"},{"week":4,"games":[{"home":8,"away":9,"homeScore":96.14,"awayScore":142.3,"winner":"AWAY"},{"home":3,"away":10,"homeScore":91.87,"awayScore":104.54,"winner":"AWAY"},{"home":2,"away":6,"homeScore":119.72,"awayScore":127.65,"winner":"AWAY"},{"home":5,"away":7,"homeScore":148.88,"awayScore":94.53,"winner":"HOME"},{"home":4,"away":12,"homeScore":82.99,"awayScore":82.34,"winner":"HOME"},{"home":11,"away":1,"homeScore":85.88,"awayScore":139.16,"winner":"AWAY"}],"capturedAt":"2026-11-30T08:34:18.203Z"},{"week":5,"games":[{"home":12,"away":8,"homeScore":52.93,"awayScore":137.5,"winner":"AWAY"},{"home":11,"away":6,"homeScore":127.47,"awayScore":105.19,"winner":"HOME"},{"home":4,"away":5,"homeScore":100.5,"awayScore":108.21,"winner":"AWAY"},{"home":2,"away":9,"homeScore":125.8,"awayScore":111.65,"winner":"HOME"},{"home":1,"away":10,"homeScore":124.27,"awayScore":113.81,"winner":"HOME"},{"home":3,"away":7,"homeScore":104.13,"awayScore":137.36,"winner":"AWAY"}],"capturedAt":"2026-11-30T08:34:18.203Z"},{"week":6,"games":[{"home":2,"away":12,"homeScore":125.06,"awayScore":45,"winner":"HOME"},{"home":10,"away":6,"homeScore":97.8,"awayScore":67.9,"winner":"HOME"},{"home":11,"away":9,"homeScore":97.49,"awayScore":123.48,"winner":"AWAY"},{"home":8,"away":5,"homeScore":75.37,"awayScore":108.91,"winner":"AWAY"},{"home":1,"away":3,"homeScore":100.06,"awayScore":78.16,"winner":"HOME"},{"home":4,"away":7,"homeScore":118.07,"awayScore":73.07,"winner":"HOME"}],"capturedAt":"2026-11-30T08:34:18.203Z"},{"week":7,"games":[{"home":7,"away":8,"homeScore":79.81,"awayScore":104.82,"winner":"AWAY"},{"home":12,"away":11,"homeScore":102.61,"awayScore":84.57,"winner":"HOME"},{"home":3,"away":4,"homeScore":93.29,"awayScore":86.1,"winner":"HOME"},{"home":6,"away":1,"homeScore":149.95,"awayScore":122.74,"winner":"HOME"},{"home":5,"away":2,"homeScore":111.33,"awayScore":91.11,"winner":"HOME"},{"home":9,"away":10,"homeScore":85.94,"awayScore":131.76,"winner":"AWAY"}],"capturedAt":"2026-11-30T08:34:18.203Z"},{"week":8,"games":[{"home":5,"away":11,"homeScore":88.44,"awayScore":107.23,"winner":"AWAY"},{"home":4,"away":8,"homeScore":118.36,"awayScore":111.3,"winner":"HOME"},{"home":10,"away":12,"homeScore":93.11,"awayScore":109.29,"winner":"AWAY"},{"home":3,"away":6,"homeScore":98.67,"awayScore":134.4,"winner":"AWAY"},{"home":1,"away":9,"homeScore":110.7,"awayScore":72.32,"winner":"HOME"},{"home":2,"away":7,"homeScore":139.27,"awayScore":114.58,"winner":"HOME"}],"capturedAt":"2026-11-30T08:34:18.203Z"},{"week":9,"games":[{"home":3,"away":8,"homeScore":86.84,"awayScore":82.71,"winner":"HOME"},{"home":12,"away":1,"homeScore":93.18,"awayScore":161.08,"winner":"AWAY"},{"home":4,"away":2,"homeScore":85.46,"awayScore":99.43,"winner":"AWAY"},{"home":11,"away":7,"homeScore":107.35,"awayScore":108.85,"winner":"AWAY"},{"home":10,"away":5,"homeScore":85.65,"awayScore":103.28,"winner":"AWAY"},{"home":9,"away":6,"homeScore":94.87,"awayScore":90.43,"winner":"HOME"}],"capturedAt":"2026-11-30T08:34:18.203Z"},{"week":10,"games":[{"home":5,"away":1,"homeScore":99.56,"awayScore":163.93,"winner":"AWAY"},{"home":11,"away":4,"homeScore":118.36,"awayScore":97.48,"winner":"HOME"},{"home":8,"away":2,"homeScore":120.2,"awayScore":102.54,"winner":"HOME"},{"home":10,"away":7,"homeScore":110.76,"awayScore":108.93,"winner":"HOME"},{"home":6,"away":12,"homeScore":81.36,"awayScore":99.14,"winner":"AWAY"},{"home":9,"away":3,"homeScore":84.29,"awayScore":115.09,"winner":"AWAY"}],"capturedAt":"2026-11-30T08:34:18.203Z"},{"week":11,"games":[{"home":1,"away":8,"homeScore":145.01,"awayScore":91.09,"winner":"HOME"},{"home":9,"away":7,"homeScore":96.81,"awayScore":104.84,"winner":"AWAY"},{"home":11,"away":3,"homeScore":93.63,"awayScore":71.07,"winner":"HOME"},{"home":2,"away":10,"homeScore":117.23,"awayScore":125.7,"winner":"AWAY"},{"home":6,"away":4,"homeScore":81.19,"awayScore":92.13,"winner":"AWAY"},{"home":12,"away":5,"homeScore":83.75,"awayScore":96.58,"winner":"AWAY"}],"capturedAt":"2026-11-30T08:34:18.203Z"}],"live":{"week":12,"games":[{"home":6,"away":7,"homeScore":53.4,"awayScore":78},{"home":9,"away":2,"homeScore":112.29,"awayScore":103.55},{"home":4,"away":1,"homeScore":81.47,"awayScore":104.4},{"home":12,"away":10,"homeScore":76.72,"awayScore":116.27},{"home":5,"away":11,"homeScore":154.17,"awayScore":139.63},{"home":3,"away":8,"homeScore":87.96,"awayScore":173.08}],"note":"Todos os confrontos dessa semana já têm pontuação parcial.","updatedAt":"2026-11-30T08:34:18.203Z"},"rosters":{"1":[{"name":"Bijan Robinson","pos":"RB","proTeam":"ATL","injury":""},{"name":"Kenneth Walker III","pos":"RB","proTeam":"KC","injury":"OUT"},{"name":"Chris Olave","pos":"WR","proTeam":"NO","injury":""},{"name":"Luther Burden III","pos":"WR","proTeam":"CHI","injury":""},{"name":"Chuba Hubbard","pos":"RB","proTeam":"CAR","injury":""},{"name":"Parker Washington","pos":"WR","proTeam":"JAX","injury":"OUT"},{"name":"Colston Loveland","pos":"TE","proTeam":"CHI","injury":"DOUBTFUL"},{"name":"Vikings D/ST","pos":"D/ST","proTeam":"MIN","injury":""},{"name":"Brock Purdy","pos":"QB","proTeam":"SF","injury":"OUT"},{"name":"Emmett Johnson","pos":"RB","proTeam":"KC","injury":""},{"name":"David Montgomery","pos":"RB","proTeam":"HOU","injury":""},{"name":"Matthew Golden","pos":"WR","proTeam":"GB","injury":""},{"name":"Antonio Williams","pos":"WR","proTeam":"WSH","injury":"QUESTIONABLE"},{"name":"Sam Darnold","pos":"QB","proTeam":"SEA","injury":""}],"2":[{"name":"Amon-Ra St. Brown","pos":"WR","proTeam":"DET","injury":""},{"name":"Brock Bowers","pos":"TE","proTeam":"LV","injury":"OUT"},{"name":"Garrett Wilson","pos":"WR","proTeam":"NYJ","injury":""},{"name":"Malik Nabers","pos":"WR","proTeam":"NYG","injury":""},{"name":"Bhayshul Tuten","pos":"RB","proTeam":"JAX","injury":"OUT"},{"name":"Jordan Love","pos":"QB","proTeam":"GB","injury":""},{"name":"Jonah Coleman","pos":"RB","proTeam":"DEN","injury":""},{"name":"Kaleb Johnson","pos":"RB","proTeam":"GB","injury":""},{"name":"Commanders D/ST","pos":"D/ST","proTeam":"WSH","injury":""},{"name":"Ted Hurst III","pos":"WR","proTeam":"TB","injury":""},{"name":"Konata Mumpfield","pos":"WR","proTeam":"LAR","injury":""},{"name":"Deshaun Watson","pos":"QB","proTeam":"CLE","injury":"QUESTIONABLE"},{"name":"Darren Waller","pos":"TE","proTeam":"CAR","injury":""},{"name":"Bam Knight","pos":"RB","proTeam":"ARI","injury":"QUESTIONABLE"}],"3":[{"name":"Christian McCaffrey","pos":"RB","proTeam":"SF","injury":""},{"name":"Zay Flowers","pos":"WR","proTeam":"BAL","injury":""},{"name":"Jaylen Warren","pos":"RB","proTeam":"PIT","injury":""},{"name":"Alvin Kamara","pos":"RB","proTeam":"NO","injury":""},{"name":"Jaguars D/ST","pos":"D/ST","proTeam":"JAX","injury":""},{"name":"Jakobi Meyers","pos":"WR","proTeam":"JAX","injury":""},{"name":"Ryan Flournoy","pos":"WR","proTeam":"DAL","injury":""},{"name":"DeMario Douglas","pos":"WR","proTeam":"NE","injury":""},{"name":"Kirk Cousins","pos":"QB","proTeam":"MIN","injury":""},{"name":"Jalen Coker","pos":"WR","proTeam":"CAR","injury":""},{"name":"Kyren Williams","pos":"RB","proTeam":"LAR","injury":""},{"name":"Brenton Strange","pos":"TE","proTeam":"JAX","injury":"QUESTIONABLE"},{"name":"Marvin Harrison Jr.","pos":"WR","proTeam":"HOU","injury":""},{"name":"Austin Ekeler","pos":"RB","proTeam":"WSH","injury":""}],"4":[{"name":"Ja'Marr Chase","pos":"WR","proTeam":"CIN","injury":""},{"name":"Rashee Rice","pos":"WR","proTeam":"KC","injury":""},{"name":"Stefon Diggs","pos":"WR","proTeam":"WSH","injury":""},{"name":"Jared Goff","pos":"QB","proTeam":"DET","injury":""},{"name":"Germie Bernard","pos":"WR","proTeam":"PIT","injury":""},{"name":"Kaelon Black","pos":"RB","proTeam":"SF","injury":""},{"name":"Davante Adams","pos":"WR","proTeam":"LAR","injury":"INJURY_RESERVE"},{"name":"Travis Kelce","pos":"TE","proTeam":"KC","injury":""},{"name":"Steelers D/ST","pos":"D/ST","proTeam":"PIT","injury":""},{"name":"Kenny Gainwell","pos":"RB","proTeam":"TB","injury":""},{"name":"Cam Skattebo","pos":"RB","proTeam":"NYG","injury":"QUESTIONABLE"},{"name":"Roman Wilson","pos":"WR","proTeam":"PIT","injury":""},{"name":"Brandon Aiyuk","pos":"WR","proTeam":"FA","injury":""},{"name":"Dylan Sampson","pos":"RB","proTeam":"CLE","injury":""}],"5":[{"name":"Jaxon Smith-Njigba","pos":"WR","proTeam":"SEA","injury":""},{"name":"Josh Allen","pos":"QB","proTeam":"BUF","injury":""},{"name":"George Kittle","pos":"TE","proTeam":"SF","injury":""},{"name":"Javonte Williams","pos":"RB","proTeam":"DAL","injury":""},{"name":"Rhamondre Stevenson","pos":"RB","proTeam":"NE","injury":""},{"name":"DK Metcalf","pos":"WR","proTeam":"PIT","injury":""},{"name":"Khalil Shakir","pos":"WR","proTeam":"BUF","injury":""},{"name":"Zach Charbonnet","pos":"RB","proTeam":"SEA","injury":""},{"name":"Keon Coleman","pos":"WR","proTeam":"BUF","injury":""},{"name":"49ers D/ST","pos":"D/ST","proTeam":"SF","injury":""},{"name":"Pat Freiermuth","pos":"TE","proTeam":"PIT","injury":""},{"name":"Samaje Perine","pos":"RB","proTeam":"CIN","injury":""},{"name":"Xavier Worthy","pos":"WR","proTeam":"KC","injury":""},{"name":"Justice Hill","pos":"RB","proTeam":"BAL","injury":""}],"6":[{"name":"Puka Nacua","pos":"WR","proTeam":"LAR","injury":"INJURY_RESERVE"},{"name":"Ashton Jeanty","pos":"RB","proTeam":"LV","injury":""},{"name":"Jeremiyah Love","pos":"RB","proTeam":"ARI","injury":"INJURY_RESERVE"},{"name":"Quinshon Judkins","pos":"RB","proTeam":"CLE","injury":""},{"name":"Tee Higgins","pos":"WR","proTeam":"CIN","injury":"OUT"},{"name":"Jayden Daniels","pos":"QB","proTeam":"WSH","injury":""},{"name":"Josh Jacobs","pos":"RB","proTeam":"GB","injury":"OUT"},{"name":"Tyler Shough","pos":"QB","proTeam":"NO","injury":""},{"name":"Adonai Mitchell","pos":"WR","proTeam":"NYJ","injury":""},{"name":"Rashod Bateman","pos":"WR","proTeam":"BAL","injury":""},{"name":"Keenan Allen","pos":"WR","proTeam":"SF","injury":""},{"name":"Buccaneers D/ST","pos":"D/ST","proTeam":"TB","injury":""},{"name":"Dalton Kincaid","pos":"TE","proTeam":"BUF","injury":""},{"name":"Chris Rodriguez Jr.","pos":"RB","proTeam":"JAX","injury":""}],"7":[{"name":"James Cook III","pos":"RB","proTeam":"BUF","injury":""},{"name":"Derrick Henry","pos":"RB","proTeam":"BAL","injury":""},{"name":"Emeka Egbuka","pos":"WR","proTeam":"TB","injury":""},{"name":"Bucky Irving","pos":"RB","proTeam":"TB","injury":""},{"name":"Patrick Mahomes","pos":"QB","proTeam":"KC","injury":""},{"name":"Seahawks D/ST","pos":"D/ST","proTeam":"SEA","injury":""},{"name":"Denzel Boston","pos":"WR","proTeam":"CLE","injury":"OUT"},{"name":"Mike Gesicki","pos":"TE","proTeam":"CIN","injury":""},{"name":"Kalif Raymond","pos":"WR","proTeam":"CHI","injury":""},{"name":"Cooper Kupp","pos":"WR","proTeam":"SEA","injury":""},{"name":"C.J. Stroud","pos":"QB","proTeam":"HOU","injury":""},{"name":"Caleb Douglas","pos":"WR","proTeam":"MIA","injury":""},{"name":"Xavier Hutchinson","pos":"WR","proTeam":"HOU","injury":""},{"name":"Jets D/ST","pos":"D/ST","proTeam":"NYJ","injury":""}],"8":[{"name":"Jahmyr Gibbs","pos":"RB","proTeam":"DET","injury":""},{"name":"Drake London","pos":"WR","proTeam":"ATL","injury":""},{"name":"Trey McBride","pos":"TE","proTeam":"ARI","injury":""},{"name":"Jaylen Waddle","pos":"WR","proTeam":"DEN","injury":""},{"name":"Mike Evans","pos":"WR","proTeam":"SF","injury":""},{"name":"Caleb Williams","pos":"QB","proTeam":"CHI","injury":"QUESTIONABLE"},{"name":"Kyle Monangai","pos":"RB","proTeam":"CHI","injury":""},{"name":"Jadarian Price","pos":"RB","proTeam":"SEA","injury":""},{"name":"Josh Downs","pos":"WR","proTeam":"KC","injury":""},{"name":"Giants D/ST","pos":"D/ST","proTeam":"NYG","injury":""},{"name":"Ladd McConkey","pos":"WR","proTeam":"LAC","injury":""},{"name":"Rome Odunze","pos":"WR","proTeam":"CHI","injury":""},{"name":"Jonathan Taylor","pos":"RB","proTeam":"IND","injury":""},{"name":"Dallas Goedert","pos":"TE","proTeam":"PHI","injury":"QUESTIONABLE"}],"9":[{"name":"Tetairoa McMillan","pos":"WR","proTeam":"CAR","injury":""},{"name":"Sam LaPorta","pos":"TE","proTeam":"DET","injury":""},{"name":"Trevor Lawrence","pos":"QB","proTeam":"JAX","injury":""},{"name":"Ollie Gordon II","pos":"RB","proTeam":"MIA","injury":""},{"name":"Jordan Mason","pos":"RB","proTeam":"MIN","injury":""},{"name":"Woody Marks","pos":"RB","proTeam":"HOU","injury":""},{"name":"Harold Fannin Jr.","pos":"TE","proTeam":"CLE","injury":""},{"name":"Jacory Croskey-Merritt","pos":"RB","proTeam":"WSH","injury":""},{"name":"Jordyn Tyson","pos":"WR","proTeam":"NO","injury":""},{"name":"D'Andre Swift","pos":"RB","proTeam":"CHI","injury":""},{"name":"Carnell Tate","pos":"WR","proTeam":"TEN","injury":""},{"name":"DJ Moore","pos":"WR","proTeam":"BUF","injury":""},{"name":"Rams D/ST","pos":"D/ST","proTeam":"LAR","injury":""},{"name":"Brian Thomas Jr.","pos":"WR","proTeam":"JAX","injury":""}],"10":[{"name":"CeeDee Lamb","pos":"WR","proTeam":"DAL","injury":""},{"name":"Justin Jefferson","pos":"WR","proTeam":"MIN","injury":""},{"name":"Travis Etienne Jr.","pos":"RB","proTeam":"NO","injury":""},{"name":"George Pickens","pos":"WR","proTeam":"DAL","injury":""},{"name":"Jameson Williams","pos":"WR","proTeam":"DET","injury":""},{"name":"Tony Pollard","pos":"RB","proTeam":"TEN","injury":""},{"name":"Matthew Stafford","pos":"QB","proTeam":"LAR","injury":""},{"name":"Blake Corum","pos":"RB","proTeam":"LAR","injury":""},{"name":"Jordan Addison","pos":"WR","proTeam":"MIN","injury":"OUT"},{"name":"Kyle Pitts Sr.","pos":"TE","proTeam":"ATL","injury":""},{"name":"Braelon Allen","pos":"RB","proTeam":"NYJ","injury":""},{"name":"Broncos D/ST","pos":"D/ST","proTeam":"DEN","injury":""},{"name":"Bo Nix","pos":"QB","proTeam":"DEN","injury":""},{"name":"T.J. Hockenson","pos":"TE","proTeam":"MIN","injury":""}],"11":[{"name":"Chase Brown","pos":"RB","proTeam":"CIN","injury":""},{"name":"Omarion Hampton","pos":"RB","proTeam":"LAC","injury":""},{"name":"Nico Collins","pos":"WR","proTeam":"HOU","injury":""},{"name":"DeVonta Smith","pos":"WR","proTeam":"PHI","injury":"QUESTIONABLE"},{"name":"Christian Watson","pos":"WR","proTeam":"GB","injury":"QUESTIONABLE"},{"name":"Dak Prescott","pos":"QB","proTeam":"DAL","injury":""},{"name":"Tucker Kraft","pos":"TE","proTeam":"GB","injury":""},{"name":"Aaron Jones Sr.","pos":"RB","proTeam":"MIN","injury":""},{"name":"Isaiah Likely","pos":"TE","proTeam":"NYG","injury":""},{"name":"KC Concepcion","pos":"WR","proTeam":"CLE","injury":""},{"name":"Drake Maye","pos":"QB","proTeam":"NE","injury":"OUT"},{"name":"Rico Dowdle","pos":"RB","proTeam":"PIT","injury":""},{"name":"Pat Bryant","pos":"WR","proTeam":"DEN","injury":""},{"name":"Bengals D/ST","pos":"D/ST","proTeam":"CIN","injury":""}],"12":[{"name":"Saquon Barkley","pos":"RB","proTeam":"PHI","injury":"QUESTIONABLE"},{"name":"A.J. Brown","pos":"WR","proTeam":"NE","injury":"INJURY_RESERVE"},{"name":"Joe Burrow","pos":"QB","proTeam":"CIN","injury":"QUESTIONABLE"},{"name":"Deebo Samuel Sr.","pos":"WR","proTeam":"SF","injury":"QUESTIONABLE"},{"name":"Devaughn Vele","pos":"WR","proTeam":"NO","injury":""},{"name":"Courtland Sutton","pos":"WR","proTeam":"DEN","injury":""},{"name":"Tyler Allgeier","pos":"RB","proTeam":"ARI","injury":""},{"name":"Emanuel Wilson","pos":"RB","proTeam":"SEA","injury":"OUT"},{"name":"Tez Johnson","pos":"WR","proTeam":"TB","injury":"QUESTIONABLE"},{"name":"Jahan Dotson","pos":"WR","proTeam":"ATL","injury":"OUT"},{"name":"Chig Okonkwo","pos":"TE","proTeam":"WSH","injury":""},{"name":"Bills D/ST","pos":"D/ST","proTeam":"BUF","injury":""},{"name":"Breece Hall","pos":"RB","proTeam":"NYJ","injury":""},{"name":"Travis Hunter","pos":"WR","proTeam":"JAX","injury":""}]},"trades":[{"id":"0fc9684a-0dce-4b61-bb99-6f752a6a3494","date":"2026-09-10T16:47:16.997Z","week":1,"teams":[1,12],"items":[{"playerId":4432620,"playerName":"Parker Washington","pos":"WR","proTeam":"JAX","fromEspnId":12,"toEspnId":1},{"playerId":4362619,"playerName":"Chris Rodriguez Jr.","pos":"RB","proTeam":"JAX","fromEspnId":1,"toEspnId":12},{"playerId":4362249,"playerName":"Jayden Reed","pos":"WR","proTeam":"GB","fromEspnId":1,"toEspnId":12}],"detailKnown":true},{"id":"d9724b5f-e530-496b-9544-e1a12f0f0acf","date":"2026-09-13T15:44:41.745Z","week":1,"teams":[4,9],"items":[{"playerId":4241985,"playerName":"J.K. Dobbins","pos":"RB","proTeam":"DEN","fromEspnId":9,"toEspnId":4},{"playerId":4429022,"playerName":"Kayshon Boutte","pos":"WR","proTeam":"HOU","fromEspnId":9,"toEspnId":4},{"playerId":4870795,"playerName":"Makai Lemon","pos":"WR","proTeam":"PHI","fromEspnId":4,"toEspnId":9},{"playerId":4429059,"playerName":"Woody Marks","pos":"RB","proTeam":"HOU","fromEspnId":4,"toEspnId":9}],"detailKnown":true},{"id":"eacd6e93-a60e-40bc-b82e-ef8eaf6da98f","date":"2026-10-09T15:23:52.344Z","week":5,"teams":[9,12],"items":[{"playerId":4701936,"playerName":"Matthew Golden","pos":"WR","proTeam":"GB","fromEspnId":12,"toEspnId":9},{"playerId":4360569,"playerName":"Jordan Mason","pos":"RB","proTeam":"MIN","fromEspnId":12,"toEspnId":9},{"playerId":4427366,"playerName":"Breece Hall","pos":"RB","proTeam":"NYJ","fromEspnId":9,"toEspnId":12},{"playerId":4569559,"playerName":"Devaughn Vele","pos":"WR","proTeam":"NO","fromEspnId":9,"toEspnId":12},{"playerId":3128429,"playerName":"Courtland Sutton","pos":"WR","proTeam":"DEN","fromEspnId":9,"toEspnId":12}],"detailKnown":true},{"id":"1d97535e-4c13-4878-8277-c2ec836c125d","date":"2026-10-21T00:34:05.817Z","week":7,"teams":[4,2],"items":[{"playerId":4697815,"playerName":"Rachaad White","pos":"RB","proTeam":"WSH","fromEspnId":2,"toEspnId":4},{"playerId":4695883,"playerName":"Jalen Coker","pos":"WR","proTeam":"CAR","fromEspnId":2,"toEspnId":4},{"playerId":4599739,"playerName":"Kendre Miller","pos":"RB","proTeam":"NO","fromEspnId":4,"toEspnId":2}],"detailKnown":true},{"id":"16f07cb7-eaa9-4d98-a371-7a0b35ecbc3d","date":"2026-10-20T23:28:03.125Z","week":7,"teams":[11,4],"items":[{"playerId":4431452,"playerName":"Drake Maye","pos":"QB","proTeam":"NE","fromEspnId":4,"toEspnId":11},{"playerId":4038815,"playerName":"Rico Dowdle","pos":"RB","proTeam":"PIT","fromEspnId":4,"toEspnId":11},{"playerId":4697815,"playerName":"Rachaad White","pos":"RB","proTeam":"WSH","fromEspnId":11,"toEspnId":4},{"playerId":4695883,"playerName":"Jalen Coker","pos":"WR","proTeam":"CAR","fromEspnId":11,"toEspnId":4}],"detailKnown":true},{"id":"7eda8ae2-f75d-4096-a4fd-abc7d8e298a9","date":"2026-11-08T14:23:08.638Z","week":9,"teams":[1,5],"items":[{"playerId":4361741,"playerName":"Brock Purdy","pos":"QB","proTeam":"SF","fromEspnId":5,"toEspnId":1},{"playerId":4360761,"playerName":"Michael Wilson","pos":"WR","proTeam":"ARI","fromEspnId":1,"toEspnId":5}],"detailKnown":true},{"id":"22e2be00-bbb1-45ca-88b0-4666a72f0b26","date":"2026-11-15T01:19:32.842Z","week":10,"teams":[4,5],"items":[{"playerId":15847,"playerName":"Travis Kelce","pos":"TE","proTeam":"KC","fromEspnId":5,"toEspnId":4},{"playerId":4241985,"playerName":"J.K. Dobbins","pos":"RB","proTeam":"DEN","fromEspnId":4,"toEspnId":5},{"playerId":4430539,"playerName":"Brenton Strange","pos":"TE","proTeam":"JAX","fromEspnId":4,"toEspnId":5}],"detailKnown":true},{"id":"2a1e9408-47fa-4fdb-9b15-99a4978d5ef8","date":"2026-11-18T15:27:15.626Z","week":11,"teams":[4,3],"items":[{"playerId":4371733,"playerName":"Kenny Gainwell","pos":"RB","proTeam":"TB","fromEspnId":3,"toEspnId":4},{"playerId":4696981,"playerName":"Cam Skattebo","pos":"RB","proTeam":"NYG","fromEspnId":3,"toEspnId":4},{"playerId":4695883,"playerName":"Jalen Coker","pos":"WR","proTeam":"CAR","fromEspnId":4,"toEspnId":3},{"playerId":4430737,"playerName":"Kyren Williams","pos":"RB","proTeam":"LAR","fromEspnId":4,"toEspnId":3}],"detailKnown":true},{"id":"34b9dd6e-0651-47cd-a83b-dba37ca790d5","date":"2026-11-19T20:56:30.656Z","week":11,"teams":[9,1],"items":[{"playerId":4880281,"playerName":"Jordyn Tyson","pos":"WR","proTeam":"NO","fromEspnId":1,"toEspnId":9},{"playerId":4259545,"playerName":"D'Andre Swift","pos":"RB","proTeam":"CHI","fromEspnId":1,"toEspnId":9},{"playerId":4871023,"playerName":"Carnell Tate","pos":"WR","proTeam":"TEN","fromEspnId":1,"toEspnId":9},{"playerId":3915416,"playerName":"DJ Moore","pos":"WR","proTeam":"BUF","fromEspnId":1,"toEspnId":9},{"playerId":4701936,"playerName":"Matthew Golden","pos":"WR","proTeam":"GB","fromEspnId":9,"toEspnId":1}],"detailKnown":true},{"id":"da67fe57-c691-484d-b477-28241eb25dc2","date":"2026-11-19T23:30:05.185Z","week":11,"teams":[8,9],"items":[{"playerId":4431299,"playerName":"Rome Odunze","pos":"WR","proTeam":"CHI","fromEspnId":9,"toEspnId":8},{"playerId":4242335,"playerName":"Jonathan Taylor","pos":"RB","proTeam":"IND","fromEspnId":9,"toEspnId":8},{"playerId":4880281,"playerName":"Jordyn Tyson","pos":"WR","proTeam":"NO","fromEspnId":8,"toEspnId":9},{"playerId":4259545,"playerName":"D'Andre Swift","pos":"RB","proTeam":"CHI","fromEspnId":8,"toEspnId":9},{"playerId":4871023,"playerName":"Carnell Tate","pos":"WR","proTeam":"TEN","fromEspnId":8,"toEspnId":9},{"playerId":3915416,"playerName":"DJ Moore","pos":"WR","proTeam":"BUF","fromEspnId":8,"toEspnId":9}],"detailKnown":true}],"tradeBlock":{"1":{"espnId":1,"teamName":"Dallas Cowboys","managerName":"DO","interesse":["WR"],"negociaveis":[{"name":"D'Andre Swift","pos":"RB","proTeam":"CHI"}],"nota":"WR2","outros":"","updatedAt":"2026-11-13T20:17:50.542Z"},"4":{"espnId":4,"teamName":"Tampa Bay Badidas","managerName":"Marcos","interesse":["RB"],"negociaveis":[{"name":"Rashee Rice","pos":"WR","proTeam":"KC"},{"name":"Stefon Diggs","pos":"WR","proTeam":"WSH"},{"name":"Germie Bernard","pos":"WR","proTeam":"PIT"},{"name":"Rachaad White","pos":"RB","proTeam":"WSH"},{"name":"Seth McGowan","pos":"RB","proTeam":"IND"},{"name":"Davante Adams","pos":"WR","proTeam":"LAR"},{"name":"Kenny Gainwell","pos":"RB","proTeam":"TB"},{"name":"Roman Wilson","pos":"WR","proTeam":"PIT"}],"nota":"Busco RB1 (top 10 ou top 20). Troco por WR (top 10 - Davante Adams ou top 20 - Rice).","outros":"","updatedAt":"2026-11-24T06:28:07.718Z"},"7":{"espnId":7,"teamName":"BUCCS","managerName":"Leandro","interesse":["WR"],"negociaveis":[{"name":"Emeka Egbuka","pos":"WR","proTeam":"TB"},{"name":"Patrick Mahomes","pos":"QB","proTeam":"KC"},{"name":"Kalif Raymond","pos":"WR","proTeam":"CHI"},{"name":"Cooper Kupp","pos":"WR","proTeam":"SEA"},{"name":"C.J. Stroud","pos":"QB","proTeam":"HOU"},{"name":"Caleb Douglas","pos":"WR","proTeam":"MIA"},{"name":"Xavier Hutchinson","pos":"WR","proTeam":"HOU"},{"name":"Jets D/ST","pos":"D/ST","proTeam":"NYJ"}],"nota":"","outros":"","updatedAt":"2026-11-27T17:18:23.386Z"}},"nflGames":{"week":12,"games":[{"date":"2026-12-01T01:15Z","statusDetail":"11/30 - 8:15 PM EST","state":"pre","completed":false,"network":"ESPN","home":{"name":"Tampa Bay Buccaneers","abbr":"TB","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png","score":"0"},"away":{"name":"Carolina Panthers","abbr":"CAR","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png","score":"0"}},{"date":"2026-11-26T01:00Z","statusDetail":"Final","state":"post","completed":true,"network":"Netflix","home":{"name":"Los Angeles Rams","abbr":"LAR","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png","score":"26"},"away":{"name":"Green Bay Packers","abbr":"GB","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png","score":"13"}},{"date":"2026-11-26T18:00Z","statusDetail":"Final","state":"post","completed":true,"network":"CBS","home":{"name":"Detroit Lions","abbr":"DET","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png","score":"35"},"away":{"name":"Chicago Bears","abbr":"CHI","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png","score":"39"}},{"date":"2026-11-26T21:30Z","statusDetail":"Final","state":"post","completed":true,"network":"Fox","home":{"name":"Dallas Cowboys","abbr":"DAL","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png","score":"38"},"away":{"name":"Philadelphia Eagles","abbr":"PHI","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png","score":"39"}},{"date":"2026-11-27T01:20Z","statusDetail":"Final","state":"post","completed":true,"network":"NBC","home":{"name":"Buffalo Bills","abbr":"BUF","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png","score":"13"},"away":{"name":"Kansas City Chiefs","abbr":"KC","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png","score":"10"}},{"date":"2026-11-27T20:00Z","statusDetail":"Final","state":"post","completed":true,"network":"Prime Video","home":{"name":"Pittsburgh Steelers","abbr":"PIT","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png","score":"27"},"away":{"name":"Denver Broncos","abbr":"DEN","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png","score":"5"}},{"date":"2026-11-29T18:00Z","statusDetail":"Final","state":"post","completed":true,"network":"CBS","home":{"name":"Cincinnati Bengals","abbr":"CIN","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png","score":"19"},"away":{"name":"New Orleans Saints","abbr":"NO","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png","score":"9"}},{"date":"2026-11-29T18:00Z","statusDetail":"Final","state":"post","completed":true,"network":"Fox","home":{"name":"Indianapolis Colts","abbr":"IND","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png","score":"30"},"away":{"name":"New York Giants","abbr":"NYG","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png","score":"34"}},{"date":"2026-11-29T18:00Z","statusDetail":"Final","state":"post","completed":true,"network":"CBS","home":{"name":"Miami Dolphins","abbr":"MIA","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png","score":"12"},"away":{"name":"New York Jets","abbr":"NYJ","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png","score":"23"}},{"date":"2026-11-29T18:00Z","statusDetail":"Final","state":"post","completed":true,"network":"Fox","home":{"name":"Minnesota Vikings","abbr":"MIN","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png","score":"28"},"away":{"name":"Atlanta Falcons","abbr":"ATL","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png","score":"14"}},{"date":"2026-11-29T18:00Z","statusDetail":"Final","state":"post","completed":true,"network":"Fox","home":{"name":"Jacksonville Jaguars","abbr":"JAX","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png","score":"37"},"away":{"name":"Tennessee Titans","abbr":"TEN","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png","score":"20"}},{"date":"2026-11-29T18:00Z","statusDetail":"Final/OT","state":"post","completed":true,"network":"CBS","home":{"name":"Houston Texans","abbr":"HOU","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png","score":"26"},"away":{"name":"Baltimore Ravens","abbr":"BAL","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png","score":"23"}},{"date":"2026-11-29T21:05Z","statusDetail":"Final","state":"post","completed":true,"network":"CBS","home":{"name":"Los Angeles Chargers","abbr":"LAC","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png","score":"10"},"away":{"name":"New England Patriots","abbr":"NE","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png","score":"35"}},{"date":"2026-11-29T21:25Z","statusDetail":"Final","state":"post","completed":true,"network":"Fox","home":{"name":"Arizona Cardinals","abbr":"ARI","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png","score":"17"},"away":{"name":"Washington Commanders","abbr":"WSH","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png","score":"27"}},{"date":"2026-11-29T21:25Z","statusDetail":"Final","state":"post","completed":true,"network":"Fox","home":{"name":"San Francisco 49ers","abbr":"SF","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png","score":"20"},"away":{"name":"Seattle Seahawks","abbr":"SEA","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png","score":"17"}},{"date":"2026-11-30T01:20Z","statusDetail":"Final","state":"post","completed":true,"network":"NBC","home":{"name":"Cleveland Browns","abbr":"CLE","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png","score":"13"},"away":{"name":"Las Vegas Raiders","abbr":"LV","logo":"https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png","score":"16"}}],"updatedAt":"2026-11-30T08:34:18.249Z"}}
+{
+  "updatedAt": "2026-12-01T08:34:18.673Z",
+  "teams": {
+    "1": {
+      "abbrev": "DC",
+      "calendarName": "DO",
+      "espnId": 1,
+      "espnName": "Dallas Cowboys",
+      "owner": "Daniel Di Giovanni",
+      "seed": 7
+    },
+    "2": {
+      "abbrev": "TN",
+      "calendarName": "Lucas",
+      "espnId": 2,
+      "espnName": "TENNESSEE",
+      "owner": "Lucas Coelho",
+      "seed": 2
+    },
+    "3": {
+      "abbrev": "JAG2",
+      "calendarName": "Fabinho",
+      "espnId": 3,
+      "espnName": "Jaguars Champions",
+      "owner": "Fabio De Osti",
+      "seed": 1
+    },
+    "4": {
+      "abbrev": "TM4",
+      "calendarName": "Marcos",
+      "espnId": 4,
+      "espnName": "Tampa Bay Badidas",
+      "owner": "Marcos Szrajer",
+      "seed": 6
+    },
+    "5": {
+      "abbrev": "DBl",
+      "calendarName": "Henrique",
+      "espnId": 5,
+      "espnName": "Davai blyat",
+      "owner": "Henrique Bovolenta",
+      "seed": 10
+    },
+    "6": {
+      "abbrev": "KNO3",
+      "calendarName": "Coto",
+      "espnId": 6,
+      "espnName": "Skynet - Genesis",
+      "owner": "Rafael Nespeche",
+      "seed": 5
+    },
+    "7": {
+      "abbrev": "TB",
+      "calendarName": "Leandro",
+      "espnId": 7,
+      "espnName": "BUCCS",
+      "owner": "Leandro Telles",
+      "seed": 8
+    },
+    "8": {
+      "abbrev": "TM8",
+      "calendarName": "Thiago",
+      "espnId": 8,
+      "espnName": "Djow's Team",
+      "owner": "Thiago Ruiz",
+      "seed": 4
+    },
+    "9": {
+      "abbrev": "JJ",
+      "calendarName": "Joao Justo",
+      "espnId": 9,
+      "espnName": "LaPorta dos Desesperados",
+      "owner": "joao justo",
+      "seed": 3
+    },
+    "10": {
+      "abbrev": "NOLA",
+      "calendarName": "João novo",
+      "espnId": 10,
+      "espnName": "Saints",
+      "owner": "Joao Mesquita",
+      "seed": 9
+    },
+    "11": {
+      "abbrev": "NTM",
+      "calendarName": "Nayla",
+      "espnId": 11,
+      "espnName": "NaylaTM",
+      "owner": "Nayla Tavares",
+      "seed": 11
+    },
+    "12": {
+      "abbrev": "TFC",
+      "calendarName": "Breno",
+      "espnId": 12,
+      "espnName": "Tinoco FC",
+      "owner": "Breno Tinoco",
+      "seed": 12
+    }
+  },
+  "history": [
+    {
+      "champion": "TENNESSEE",
+      "second": "Dallas Cowboys",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "11-3-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 2,
+          "record": "7-7-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 3,
+          "record": "7-7-0",
+          "team": "Jaguars Fodex"
+        },
+        {
+          "rank": 4,
+          "record": "7-7-0",
+          "team": "Madai Cotonera"
+        },
+        {
+          "rank": 5,
+          "record": "6-8-0",
+          "team": "PLUM"
+        },
+        {
+          "rank": 6,
+          "record": "6-8-0",
+          "team": "Packers"
+        },
+        {
+          "rank": 7,
+          "record": "6-8-0",
+          "team": "DoniAndaime"
+        },
+        {
+          "rank": 8,
+          "record": "6-8-0",
+          "team": "Buccs"
+        }
+      ],
+      "third": "Jaguars Fodex",
+      "year": 2012
+    },
+    {
+      "champion": "Dallas Cowboys",
+      "second": "Djow's Team",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "8-6-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 2,
+          "record": "10-4-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 3,
+          "record": "9-5-0",
+          "team": "Jaguars Fodex"
+        },
+        {
+          "rank": 4,
+          "record": "12-2-0",
+          "team": "Packers"
+        },
+        {
+          "rank": 5,
+          "record": "7-7-0",
+          "team": "Madai Cotonera"
+        },
+        {
+          "rank": 6,
+          "record": "7-7-0",
+          "team": "Buccs"
+        },
+        {
+          "rank": 7,
+          "record": "6-8-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 8,
+          "record": "4-10-0",
+          "team": "PLUM"
+        },
+        {
+          "rank": 9,
+          "record": "4-10-0",
+          "team": "DoniAndaime"
+        },
+        {
+          "rank": 10,
+          "record": "3-11-0",
+          "team": "Evil Empire"
+        }
+      ],
+      "third": "Jaguars Fodex",
+      "year": 2013
+    },
+    {
+      "champion": "Jacksonville Jaguars",
+      "second": "Djow's Team",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "9-5-0",
+          "team": "Jacksonville Jaguars"
+        },
+        {
+          "rank": 2,
+          "record": "9-5-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 3,
+          "record": "8-6-0",
+          "team": "PACKERS"
+        },
+        {
+          "rank": 4,
+          "record": "9-5-0",
+          "team": "Buccs"
+        },
+        {
+          "rank": 5,
+          "record": "6-8-0",
+          "team": "Madai Cotonera"
+        },
+        {
+          "rank": 6,
+          "record": "7-7-0",
+          "team": "Rhinos"
+        },
+        {
+          "rank": 7,
+          "record": "6-8-0",
+          "team": "Gooooo Pats"
+        },
+        {
+          "rank": 8,
+          "record": "6-8-0",
+          "team": "TENNESSEE Jaguars"
+        },
+        {
+          "rank": 9,
+          "record": "5-9-0",
+          "team": "Dallas Buccaneers"
+        },
+        {
+          "rank": 10,
+          "record": "5-9-0",
+          "team": "NY Giants"
+        }
+      ],
+      "third": "PACKERS",
+      "year": 2014
+    },
+    {
+      "champion": "Dallas Cowboys",
+      "second": "Rhinos",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "8-6-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 2,
+          "record": "9-5-0",
+          "team": "Rhinos"
+        },
+        {
+          "rank": 3,
+          "record": "9-5-0",
+          "team": "NY DOLAR"
+        },
+        {
+          "rank": 4,
+          "record": "8-6-0",
+          "team": "Madai Cotonera"
+        },
+        {
+          "rank": 5,
+          "record": "5-9-0",
+          "team": "Jacksonville Jaguars"
+        },
+        {
+          "rank": 6,
+          "record": "7-7-0",
+          "team": "Gooooo Pats"
+        },
+        {
+          "rank": 7,
+          "record": "8-6-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 8,
+          "record": "8-6-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 9,
+          "record": "4-10-0",
+          "team": "PACKERS"
+        },
+        {
+          "rank": 10,
+          "record": "4-10-0",
+          "team": "Buccs"
+        }
+      ],
+      "third": "NY DOLAR",
+      "year": 2015
+    },
+    {
+      "champion": "Dallas Cowboys",
+      "second": "Madai Cotonera",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "10-4-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 2,
+          "record": "11-3-0",
+          "team": "Madai Cotonera"
+        },
+        {
+          "rank": 3,
+          "record": "9-5-0",
+          "team": "PACKERS"
+        },
+        {
+          "rank": 4,
+          "record": "7-7-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 5,
+          "record": "6-8-0",
+          "team": "Go Pats e fumo cachorrao"
+        },
+        {
+          "rank": 6,
+          "record": "7-7-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 7,
+          "record": "6-8-0",
+          "team": "NY GIANT VOLTOU A DORMIR"
+        },
+        {
+          "rank": 8,
+          "record": "5-9-0",
+          "team": "Jacksonville Jaguars"
+        },
+        {
+          "rank": 9,
+          "record": "5-9-0",
+          "team": "Rhinos"
+        },
+        {
+          "rank": 10,
+          "record": "4-10-0",
+          "team": "Buccs"
+        }
+      ],
+      "third": "PACKERS",
+      "year": 2016
+    },
+    {
+      "champion": "Go Pats e fumo cachorrao",
+      "second": "Djow's Team",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "8-6-0",
+          "team": "Go Pats e fumo cachorrao"
+        },
+        {
+          "rank": 2,
+          "record": "10-4-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 3,
+          "record": "10-4-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 4,
+          "record": "9-5-0",
+          "team": "Buccs"
+        },
+        {
+          "rank": 5,
+          "record": "7-7-0",
+          "team": "Rhinos"
+        },
+        {
+          "rank": 6,
+          "record": "7-7-0",
+          "team": "Madai Cotonera"
+        },
+        {
+          "rank": 7,
+          "record": "6-8-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 8,
+          "record": "6-8-0",
+          "team": "Renegados Team Jags"
+        },
+        {
+          "rank": 9,
+          "record": "5-9-0",
+          "team": "PACKERS"
+        },
+        {
+          "rank": 10,
+          "record": "2-12-0",
+          "team": "Giantao Campiao"
+        }
+      ],
+      "third": "Dallas Cowboys",
+      "year": 2017
+    },
+    {
+      "champion": "Djow's Team",
+      "second": "Dallas Cowboys",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "9-5-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 2,
+          "record": "10-4-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 3,
+          "record": "9-5-0",
+          "team": "PACKERS"
+        },
+        {
+          "rank": 4,
+          "record": "8-6-0",
+          "team": "Madai Cotonera"
+        },
+        {
+          "rank": 5,
+          "record": "7-7-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 6,
+          "record": "7-7-0",
+          "team": "Rhinos"
+        },
+        {
+          "rank": 7,
+          "record": "5-9-0",
+          "team": "Renegados Team Jags"
+        },
+        {
+          "rank": 8,
+          "record": "7-7-0",
+          "team": "Pimpaco"
+        },
+        {
+          "rank": 9,
+          "record": "5-9-0",
+          "team": "Go Pats e fumo cachorrao"
+        },
+        {
+          "rank": 10,
+          "record": "3-11-0",
+          "team": "Buccs"
+        }
+      ],
+      "third": "PACKERS",
+      "year": 2018
+    },
+    {
+      "champion": "Djow's Team",
+      "second": "PACKERS",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "9-5-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 2,
+          "record": "9-5-0",
+          "team": "PACKERS"
+        },
+        {
+          "rank": 3,
+          "record": "10-4-0",
+          "team": "Go Patssss"
+        },
+        {
+          "rank": 4,
+          "record": "10-4-0",
+          "team": "Buccs"
+        },
+        {
+          "rank": 5,
+          "record": "8-6-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 6,
+          "record": "8-6-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 7,
+          "record": "6-8-0",
+          "team": "Rhinos"
+        },
+        {
+          "rank": 8,
+          "record": "5-9-0",
+          "team": "Bigodito Team"
+        },
+        {
+          "rank": 9,
+          "record": "4-10-0",
+          "team": "Pimpaco"
+        },
+        {
+          "rank": 10,
+          "record": "1-13-0",
+          "team": "Madai Cotonera"
+        }
+      ],
+      "third": "Go Patssss",
+      "year": 2019
+    },
+    {
+      "champion": "Djow's Team",
+      "second": "Dallas Cowboys",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "12-2-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 2,
+          "record": "9-5-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 3,
+          "record": "8-6-0",
+          "team": "Pimpaco"
+        },
+        {
+          "rank": 4,
+          "record": "9-5-0",
+          "team": "Rhinos"
+        },
+        {
+          "rank": 5,
+          "record": "5-9-0",
+          "team": "PACKERS"
+        },
+        {
+          "rank": 6,
+          "record": "6-8-0",
+          "team": "Mundo Bita Football Team"
+        },
+        {
+          "rank": 7,
+          "record": "8-6-0",
+          "team": "Chegado's Team"
+        },
+        {
+          "rank": 8,
+          "record": "7-7-0",
+          "team": "Go Patssss"
+        },
+        {
+          "rank": 9,
+          "record": "5-9-0",
+          "team": "Buccs"
+        },
+        {
+          "rank": 10,
+          "record": "1-13-0",
+          "team": "TENNESSEE"
+        }
+      ],
+      "third": "Pimpaco",
+      "year": 2020
+    },
+    {
+      "champion": "Dallas Cowboys",
+      "second": "Mintor2022",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "9-6-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 2,
+          "record": "10-5-0",
+          "team": "Mintor2022"
+        },
+        {
+          "rank": 3,
+          "record": "9-6-0",
+          "team": "Go Patssss"
+        },
+        {
+          "rank": 4,
+          "record": "9-6-0",
+          "team": "Chegado's Team"
+        },
+        {
+          "rank": 5,
+          "record": "8-7-0",
+          "team": "BUCCS"
+        },
+        {
+          "rank": 6,
+          "record": "8-7-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 7,
+          "record": "6-9-0",
+          "team": "PACKERS"
+        },
+        {
+          "rank": 8,
+          "record": "7-8-0",
+          "team": "Pimpaco"
+        },
+        {
+          "rank": 9,
+          "record": "5-10-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 10,
+          "record": "4-11-0",
+          "team": "Rhinos"
+        }
+      ],
+      "third": "Go Patssss",
+      "year": 2021
+    },
+    {
+      "champion": "Rhinos",
+      "second": "PACKERS",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "10-5-0",
+          "team": "Rhinos"
+        },
+        {
+          "rank": 2,
+          "record": "8-7-0",
+          "team": "PACKERS"
+        },
+        {
+          "rank": 3,
+          "record": "11-4-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 4,
+          "record": "10-5-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 5,
+          "record": "7-8-0",
+          "team": "Duvvvvaaaalllll"
+        },
+        {
+          "rank": 6,
+          "record": "8-7-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 7,
+          "record": "7-8-0",
+          "team": "CUMPADRE"
+        },
+        {
+          "rank": 8,
+          "record": "6-9-0",
+          "team": "Go Patssss"
+        },
+        {
+          "rank": 9,
+          "record": "5-10-0",
+          "team": "Pimpaco"
+        },
+        {
+          "rank": 10,
+          "record": "3-12-0",
+          "team": "BUCCS"
+        }
+      ],
+      "third": "TENNESSEE",
+      "year": 2022
+    },
+    {
+      "champion": "Rhinos",
+      "second": "Go Patssss",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "11-4-0",
+          "team": "Rhinos"
+        },
+        {
+          "rank": 2,
+          "record": "9-6-0",
+          "team": "Go Patssss"
+        },
+        {
+          "rank": 3,
+          "record": "7-8-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 4,
+          "record": "9-6-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 5,
+          "record": "7-8-0",
+          "team": "Jaguars"
+        },
+        {
+          "rank": 6,
+          "record": "7-8-0",
+          "team": "PACKERS BFL CHAMPIONS 2022"
+        },
+        {
+          "rank": 7,
+          "record": "7-8-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 8,
+          "record": "7-8-0",
+          "team": "BUCCS"
+        },
+        {
+          "rank": 9,
+          "record": "6-9-0",
+          "team": "Pimpaco"
+        },
+        {
+          "rank": 10,
+          "record": "5-10-0",
+          "team": "PEUGEOT 207"
+        }
+      ],
+      "third": "TENNESSEE",
+      "year": 2023
+    },
+    {
+      "champion": "Dallas Cowboys",
+      "second": "Jaguars",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "10-5-0",
+          "team": "Dallas Cowboys"
+        },
+        {
+          "rank": 2,
+          "record": "10-5-0",
+          "team": "Jaguars"
+        },
+        {
+          "rank": 3,
+          "record": "12-3-0",
+          "team": "Go Patssss"
+        },
+        {
+          "rank": 4,
+          "record": "10-5-0",
+          "team": "PACKERS BFL CHAMPIONS 2022"
+        },
+        {
+          "rank": 5,
+          "record": "6-9-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 6,
+          "record": "6-9-0",
+          "team": "X"
+        },
+        {
+          "rank": 7,
+          "record": "9-6-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 8,
+          "record": "8-7-0",
+          "team": "Pimpaco"
+        },
+        {
+          "rank": 9,
+          "record": "3-12-0",
+          "team": "BUCCS"
+        },
+        {
+          "rank": 10,
+          "record": "1-14-0",
+          "team": "Rhinos"
+        }
+      ],
+      "third": "Go Patssss",
+      "year": 2024
+    },
+    {
+      "champion": "Jaguars",
+      "second": "TENNESSEE",
+      "standings": [
+        {
+          "rank": 1,
+          "record": "9-6-0",
+          "team": "Jaguars"
+        },
+        {
+          "rank": 2,
+          "record": "9-6-0",
+          "team": "TENNESSEE"
+        },
+        {
+          "rank": 3,
+          "record": "9-6-0",
+          "team": "Go Patssss"
+        },
+        {
+          "rank": 4,
+          "record": "12-3-0",
+          "team": "Djow's Team"
+        },
+        {
+          "rank": 5,
+          "record": "7-8-0",
+          "team": "CHAMPIONS DOGS"
+        },
+        {
+          "rank": 6,
+          "record": "7-8-0",
+          "team": "Tampa Bay Badidas"
+        },
+        {
+          "rank": 7,
+          "record": "8-7-0",
+          "team": "Sai Zica"
+        },
+        {
+          "rank": 8,
+          "record": "8-7-0",
+          "team": "Pimpaco"
+        },
+        {
+          "rank": 9,
+          "record": "3-12-0",
+          "team": "BUCCS"
+        },
+        {
+          "rank": 10,
+          "record": "3-12-0",
+          "team": "Rhinos"
+        }
+      ],
+      "third": "Go Patssss",
+      "year": 2025
+    }
+  ],
+  "managers": {
+    "amintore": {
+      "displayName": "Amintore",
+      "notes": "Jogou 2012-2017, saiu da liga em 2017",
+      "status": "departed",
+      "teamNames": [
+        "DoniAndaime",
+        "NY Giants",
+        "NY DOLAR",
+        "NY GIANT VOLTOU A DORMIR",
+        "Giantao Campiao"
+      ]
+    },
+    "anselmo": {
+      "displayName": "Anselmo",
+      "notes": "Entrou em 2014 no lugar do Plum, jogou até 2025, saiu em 2026",
+      "status": "departed",
+      "teamNames": [
+        "Rhinos"
+      ]
+    },
+    "breno": {
+      "currentTeam": "Tinoco FC",
+      "displayName": "Breno",
+      "notes": "Entrou na liga em 2026",
+      "realName": "Breno Tinoco",
+      "status": "current",
+      "teamNames": [
+        "Tinoco FC"
+      ]
+    },
+    "cachorrao": {
+      "displayName": "Cachorrão",
+      "notes": "Membro tradicional da liga (2012-2024), saiu antes da temporada 2025",
+      "status": "departed",
+      "teamNames": [
+        "Packers",
+        "PACKERS",
+        "PACKERS BFL CHAMPIONS 2022"
+      ]
+    },
+    "coto": {
+      "currentTeam": "Skynet - Genesis",
+      "displayName": "Coto",
+      "realName": "Rafael Nespeche",
+      "status": "current",
+      "teamNames": [
+        "Madai Cotonera",
+        "Mundo Bita Football Team",
+        "Mintor2022",
+        "CUMPADRE",
+        "PEUGEOT 207",
+        "X",
+        "CHAMPIONS DOGS"
+      ]
+    },
+    "do": {
+      "currentTeam": "Dallas Cowboys",
+      "displayName": "DO",
+      "realName": "Daniel Di Giovanni",
+      "status": "current",
+      "teamNames": [
+        "Dallas Cowboys",
+        "Dallas Buccaneers",
+        "Sai Zica"
+      ]
+    },
+    "fabinho": {
+      "currentTeam": "Jaguars Champions",
+      "displayName": "Fabinho",
+      "realName": "Fabio De Osti",
+      "status": "current",
+      "teamNames": [
+        "Jaguars Fodex",
+        "Jacksonville Jaguars",
+        "Renegados Team Jags",
+        "Bigodito Team",
+        "Chegado's Team",
+        "Duvvvvaaaalllll",
+        "Jaguars"
+      ]
+    },
+    "henrique": {
+      "currentTeam": "Davai blyat",
+      "displayName": "Henrique",
+      "notes": "Entrou na liga em 2026",
+      "realName": "Henrique Bovolenta",
+      "status": "current",
+      "teamNames": [
+        "Davai blyat"
+      ]
+    },
+    "joao-justo": {
+      "currentTeam": "LaPorta dos Desesperados",
+      "displayName": "Joao Justo",
+      "realName": "joao justo",
+      "status": "current",
+      "teamNames": [
+        "Evil Empire",
+        "Gooooo Pats",
+        "Go Pats e fumo cachorrao",
+        "Go Patssss"
+      ]
+    },
+    "joao-novo": {
+      "currentTeam": "Saints",
+      "displayName": "João novo",
+      "notes": "Entrou na liga em 2026",
+      "realName": "Joao Mesquita",
+      "status": "current",
+      "teamNames": [
+        "Saints"
+      ]
+    },
+    "leandro": {
+      "currentTeam": "BUCCS",
+      "displayName": "Leandro",
+      "realName": "Leandro Telles",
+      "status": "current",
+      "teamNames": [
+        "BUCCS",
+        "Buccs"
+      ]
+    },
+    "lucas": {
+      "currentTeam": "TENNESSEE",
+      "displayName": "Lucas",
+      "realName": "Lucas Coelho",
+      "status": "current",
+      "teamNames": [
+        "TENNESSEE",
+        "TENNESSEE Jaguars"
+      ]
+    },
+    "manoel": {
+      "displayName": "Manoel",
+      "notes": "Jogou 2018-2025, saiu em 2026",
+      "status": "departed",
+      "teamNames": [
+        "Pimpaco"
+      ]
+    },
+    "marcos": {
+      "currentTeam": "Tampa Bay Badidas",
+      "displayName": "Marcos",
+      "notes": "Entrou na liga em 2025",
+      "realName": "Marcos Szrajer",
+      "status": "current",
+      "teamNames": [
+        "Tampa Bay Badidas"
+      ]
+    },
+    "nayla": {
+      "currentTeam": "NaylaTM",
+      "displayName": "Nayla",
+      "notes": "Entrou na liga em 2026",
+      "realName": "Nayla Tavares",
+      "status": "current",
+      "teamNames": [
+        "NaylaTM"
+      ]
+    },
+    "plum": {
+      "displayName": "Plum",
+      "notes": "Jogou 2012-2013, identidade não lembrada pelo grupo",
+      "status": "departed",
+      "teamNames": [
+        "PLUM"
+      ]
+    },
+    "thiago": {
+      "currentTeam": "Djow's Team",
+      "displayName": "Thiago",
+      "realName": "Thiago Ruiz",
+      "status": "current",
+      "teamNames": [
+        "Djow's Team"
+      ]
+    }
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "games": [
+        {
+          "home": 11,
+          "away": 8,
+          "homeScore": 105.24,
+          "awayScore": 140.56,
+          "winner": "AWAY"
+        },
+        {
+          "home": 2,
+          "away": 3,
+          "homeScore": 126.32,
+          "awayScore": 102.3,
+          "winner": "HOME"
+        },
+        {
+          "home": 4,
+          "away": 10,
+          "homeScore": 70.51,
+          "awayScore": 72.11,
+          "winner": "AWAY"
+        },
+        {
+          "home": 12,
+          "away": 9,
+          "homeScore": 79.03,
+          "awayScore": 104.11,
+          "winner": "AWAY"
+        },
+        {
+          "home": 5,
+          "away": 6,
+          "homeScore": 123.69,
+          "awayScore": 92.68,
+          "winner": "HOME"
+        },
+        {
+          "home": 7,
+          "away": 1,
+          "homeScore": 119.82,
+          "awayScore": 200.69,
+          "winner": "AWAY"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    },
+    {
+      "week": 2,
+      "games": [
+        {
+          "home": 12,
+          "away": 3,
+          "homeScore": 71.56,
+          "awayScore": 131.28,
+          "winner": "AWAY"
+        },
+        {
+          "home": 6,
+          "away": 7,
+          "homeScore": 76.16,
+          "awayScore": 111.01,
+          "winner": "AWAY"
+        },
+        {
+          "home": 11,
+          "away": 2,
+          "homeScore": 116.66,
+          "awayScore": 120.03,
+          "winner": "AWAY"
+        },
+        {
+          "home": 4,
+          "away": 1,
+          "homeScore": 108.43,
+          "awayScore": 104.53,
+          "winner": "HOME"
+        },
+        {
+          "home": 8,
+          "away": 10,
+          "homeScore": 93.4,
+          "awayScore": 112.33,
+          "winner": "AWAY"
+        },
+        {
+          "home": 5,
+          "away": 9,
+          "homeScore": 122.06,
+          "awayScore": 107.02,
+          "winner": "HOME"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    },
+    {
+      "week": 3,
+      "games": [
+        {
+          "home": 6,
+          "away": 8,
+          "homeScore": 109.82,
+          "awayScore": 114.39,
+          "winner": "AWAY"
+        },
+        {
+          "home": 4,
+          "away": 9,
+          "homeScore": 87.06,
+          "awayScore": 75.13,
+          "winner": "HOME"
+        },
+        {
+          "home": 11,
+          "away": 10,
+          "homeScore": 95.18,
+          "awayScore": 98.18,
+          "winner": "AWAY"
+        },
+        {
+          "home": 7,
+          "away": 12,
+          "homeScore": 93.83,
+          "awayScore": 85.5,
+          "winner": "HOME"
+        },
+        {
+          "home": 3,
+          "away": 5,
+          "homeScore": 129.7,
+          "awayScore": 108.77,
+          "winner": "HOME"
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "homeScore": 137.66,
+          "awayScore": 102.03,
+          "winner": "HOME"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    },
+    {
+      "week": 4,
+      "games": [
+        {
+          "home": 8,
+          "away": 9,
+          "homeScore": 96.14,
+          "awayScore": 142.3,
+          "winner": "AWAY"
+        },
+        {
+          "home": 3,
+          "away": 10,
+          "homeScore": 91.87,
+          "awayScore": 104.54,
+          "winner": "AWAY"
+        },
+        {
+          "home": 2,
+          "away": 6,
+          "homeScore": 119.72,
+          "awayScore": 127.65,
+          "winner": "AWAY"
+        },
+        {
+          "home": 5,
+          "away": 7,
+          "homeScore": 148.88,
+          "awayScore": 94.53,
+          "winner": "HOME"
+        },
+        {
+          "home": 4,
+          "away": 12,
+          "homeScore": 82.99,
+          "awayScore": 82.34,
+          "winner": "HOME"
+        },
+        {
+          "home": 11,
+          "away": 1,
+          "homeScore": 85.88,
+          "awayScore": 139.16,
+          "winner": "AWAY"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    },
+    {
+      "week": 5,
+      "games": [
+        {
+          "home": 12,
+          "away": 8,
+          "homeScore": 52.93,
+          "awayScore": 137.5,
+          "winner": "AWAY"
+        },
+        {
+          "home": 11,
+          "away": 6,
+          "homeScore": 127.47,
+          "awayScore": 105.19,
+          "winner": "HOME"
+        },
+        {
+          "home": 4,
+          "away": 5,
+          "homeScore": 100.5,
+          "awayScore": 108.21,
+          "winner": "AWAY"
+        },
+        {
+          "home": 2,
+          "away": 9,
+          "homeScore": 125.8,
+          "awayScore": 111.65,
+          "winner": "HOME"
+        },
+        {
+          "home": 1,
+          "away": 10,
+          "homeScore": 124.27,
+          "awayScore": 113.81,
+          "winner": "HOME"
+        },
+        {
+          "home": 3,
+          "away": 7,
+          "homeScore": 104.13,
+          "awayScore": 137.36,
+          "winner": "AWAY"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    },
+    {
+      "week": 6,
+      "games": [
+        {
+          "home": 2,
+          "away": 12,
+          "homeScore": 125.06,
+          "awayScore": 45,
+          "winner": "HOME"
+        },
+        {
+          "home": 10,
+          "away": 6,
+          "homeScore": 97.8,
+          "awayScore": 67.9,
+          "winner": "HOME"
+        },
+        {
+          "home": 11,
+          "away": 9,
+          "homeScore": 97.49,
+          "awayScore": 123.48,
+          "winner": "AWAY"
+        },
+        {
+          "home": 8,
+          "away": 5,
+          "homeScore": 75.37,
+          "awayScore": 108.91,
+          "winner": "AWAY"
+        },
+        {
+          "home": 1,
+          "away": 3,
+          "homeScore": 100.06,
+          "awayScore": 78.16,
+          "winner": "HOME"
+        },
+        {
+          "home": 4,
+          "away": 7,
+          "homeScore": 118.07,
+          "awayScore": 73.07,
+          "winner": "HOME"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    },
+    {
+      "week": 7,
+      "games": [
+        {
+          "home": 7,
+          "away": 8,
+          "homeScore": 79.81,
+          "awayScore": 104.82,
+          "winner": "AWAY"
+        },
+        {
+          "home": 12,
+          "away": 11,
+          "homeScore": 102.61,
+          "awayScore": 84.57,
+          "winner": "HOME"
+        },
+        {
+          "home": 3,
+          "away": 4,
+          "homeScore": 93.29,
+          "awayScore": 86.1,
+          "winner": "HOME"
+        },
+        {
+          "home": 6,
+          "away": 1,
+          "homeScore": 149.95,
+          "awayScore": 122.74,
+          "winner": "HOME"
+        },
+        {
+          "home": 5,
+          "away": 2,
+          "homeScore": 111.33,
+          "awayScore": 91.11,
+          "winner": "HOME"
+        },
+        {
+          "home": 9,
+          "away": 10,
+          "homeScore": 85.94,
+          "awayScore": 131.76,
+          "winner": "AWAY"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    },
+    {
+      "week": 8,
+      "games": [
+        {
+          "home": 5,
+          "away": 11,
+          "homeScore": 88.44,
+          "awayScore": 107.23,
+          "winner": "AWAY"
+        },
+        {
+          "home": 4,
+          "away": 8,
+          "homeScore": 118.36,
+          "awayScore": 111.3,
+          "winner": "HOME"
+        },
+        {
+          "home": 10,
+          "away": 12,
+          "homeScore": 93.11,
+          "awayScore": 109.29,
+          "winner": "AWAY"
+        },
+        {
+          "home": 3,
+          "away": 6,
+          "homeScore": 98.67,
+          "awayScore": 134.4,
+          "winner": "AWAY"
+        },
+        {
+          "home": 1,
+          "away": 9,
+          "homeScore": 110.7,
+          "awayScore": 72.32,
+          "winner": "HOME"
+        },
+        {
+          "home": 2,
+          "away": 7,
+          "homeScore": 139.27,
+          "awayScore": 114.58,
+          "winner": "HOME"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    },
+    {
+      "week": 9,
+      "games": [
+        {
+          "home": 3,
+          "away": 8,
+          "homeScore": 86.84,
+          "awayScore": 82.71,
+          "winner": "HOME"
+        },
+        {
+          "home": 12,
+          "away": 1,
+          "homeScore": 93.18,
+          "awayScore": 161.08,
+          "winner": "AWAY"
+        },
+        {
+          "home": 4,
+          "away": 2,
+          "homeScore": 85.46,
+          "awayScore": 99.43,
+          "winner": "AWAY"
+        },
+        {
+          "home": 11,
+          "away": 7,
+          "homeScore": 107.35,
+          "awayScore": 108.85,
+          "winner": "AWAY"
+        },
+        {
+          "home": 10,
+          "away": 5,
+          "homeScore": 85.65,
+          "awayScore": 103.28,
+          "winner": "AWAY"
+        },
+        {
+          "home": 9,
+          "away": 6,
+          "homeScore": 94.87,
+          "awayScore": 90.43,
+          "winner": "HOME"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    },
+    {
+      "week": 10,
+      "games": [
+        {
+          "home": 5,
+          "away": 1,
+          "homeScore": 99.56,
+          "awayScore": 163.93,
+          "winner": "AWAY"
+        },
+        {
+          "home": 11,
+          "away": 4,
+          "homeScore": 118.36,
+          "awayScore": 97.48,
+          "winner": "HOME"
+        },
+        {
+          "home": 8,
+          "away": 2,
+          "homeScore": 120.2,
+          "awayScore": 102.54,
+          "winner": "HOME"
+        },
+        {
+          "home": 10,
+          "away": 7,
+          "homeScore": 110.76,
+          "awayScore": 108.93,
+          "winner": "HOME"
+        },
+        {
+          "home": 6,
+          "away": 12,
+          "homeScore": 81.36,
+          "awayScore": 99.14,
+          "winner": "AWAY"
+        },
+        {
+          "home": 9,
+          "away": 3,
+          "homeScore": 84.29,
+          "awayScore": 115.09,
+          "winner": "AWAY"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    },
+    {
+      "week": 11,
+      "games": [
+        {
+          "home": 1,
+          "away": 8,
+          "homeScore": 145.01,
+          "awayScore": 91.09,
+          "winner": "HOME"
+        },
+        {
+          "home": 9,
+          "away": 7,
+          "homeScore": 96.81,
+          "awayScore": 104.84,
+          "winner": "AWAY"
+        },
+        {
+          "home": 11,
+          "away": 3,
+          "homeScore": 93.63,
+          "awayScore": 71.07,
+          "winner": "HOME"
+        },
+        {
+          "home": 2,
+          "away": 10,
+          "homeScore": 117.23,
+          "awayScore": 125.7,
+          "winner": "AWAY"
+        },
+        {
+          "home": 6,
+          "away": 4,
+          "homeScore": 81.19,
+          "awayScore": 92.13,
+          "winner": "AWAY"
+        },
+        {
+          "home": 12,
+          "away": 5,
+          "homeScore": 83.75,
+          "awayScore": 96.58,
+          "winner": "AWAY"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    },
+    {
+      "week": 12,
+      "games": [
+        {
+          "home": 6,
+          "away": 7,
+          "homeScore": 53.02,
+          "awayScore": 123.6,
+          "winner": "AWAY"
+        },
+        {
+          "home": 9,
+          "away": 2,
+          "homeScore": 122.99,
+          "awayScore": 105.45,
+          "winner": "HOME"
+        },
+        {
+          "home": 4,
+          "away": 1,
+          "homeScore": 85.77,
+          "awayScore": 146.4,
+          "winner": "AWAY"
+        },
+        {
+          "home": 12,
+          "away": 10,
+          "homeScore": 76.72,
+          "awayScore": 116.27,
+          "winner": "AWAY"
+        },
+        {
+          "home": 5,
+          "away": 11,
+          "homeScore": 154.17,
+          "awayScore": 139.63,
+          "winner": "HOME"
+        },
+        {
+          "home": 3,
+          "away": 8,
+          "homeScore": 87.96,
+          "awayScore": 173.08,
+          "winner": "AWAY"
+        }
+      ],
+      "capturedAt": "2026-12-01T08:34:18.241Z"
+    }
+  ],
+  "live": {
+    "week": 13,
+    "games": [
+      {
+        "home": 2,
+        "away": 8,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "home": 11,
+        "away": 10,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "home": 3,
+        "away": 9,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "home": 1,
+        "away": 6,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "home": 5,
+        "away": 12,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "home": 7,
+        "away": 4,
+        "homeScore": 0,
+        "awayScore": 0
+      }
+    ],
+    "note": "Os confrontos dessa semana ainda não começaram.",
+    "updatedAt": "2026-12-01T08:34:18.242Z"
+  },
+  "rosters": {
+    "1": [
+      {
+        "name": "Bijan Robinson",
+        "pos": "RB",
+        "proTeam": "ATL",
+        "injury": ""
+      },
+      {
+        "name": "Kenneth Walker III",
+        "pos": "RB",
+        "proTeam": "KC",
+        "injury": ""
+      },
+      {
+        "name": "Chris Olave",
+        "pos": "WR",
+        "proTeam": "NO",
+        "injury": ""
+      },
+      {
+        "name": "Luther Burden III",
+        "pos": "WR",
+        "proTeam": "CHI",
+        "injury": ""
+      },
+      {
+        "name": "Chuba Hubbard",
+        "pos": "RB",
+        "proTeam": "CAR",
+        "injury": ""
+      },
+      {
+        "name": "Parker Washington",
+        "pos": "WR",
+        "proTeam": "JAX",
+        "injury": "OUT"
+      },
+      {
+        "name": "Colston Loveland",
+        "pos": "TE",
+        "proTeam": "CHI",
+        "injury": "OUT"
+      },
+      {
+        "name": "Vikings D/ST",
+        "pos": "D/ST",
+        "proTeam": "MIN",
+        "injury": ""
+      },
+      {
+        "name": "Brock Purdy",
+        "pos": "QB",
+        "proTeam": "SF",
+        "injury": "OUT"
+      },
+      {
+        "name": "Emmett Johnson",
+        "pos": "RB",
+        "proTeam": "KC",
+        "injury": ""
+      },
+      {
+        "name": "David Montgomery",
+        "pos": "RB",
+        "proTeam": "HOU",
+        "injury": ""
+      },
+      {
+        "name": "Matthew Golden",
+        "pos": "WR",
+        "proTeam": "GB",
+        "injury": ""
+      },
+      {
+        "name": "Antonio Williams",
+        "pos": "WR",
+        "proTeam": "WSH",
+        "injury": "DOUBTFUL"
+      },
+      {
+        "name": "Sam Darnold",
+        "pos": "QB",
+        "proTeam": "SEA",
+        "injury": ""
+      }
+    ],
+    "2": [
+      {
+        "name": "Amon-Ra St. Brown",
+        "pos": "WR",
+        "proTeam": "DET",
+        "injury": ""
+      },
+      {
+        "name": "Brock Bowers",
+        "pos": "TE",
+        "proTeam": "LV",
+        "injury": "OUT"
+      },
+      {
+        "name": "Garrett Wilson",
+        "pos": "WR",
+        "proTeam": "NYJ",
+        "injury": ""
+      },
+      {
+        "name": "Malik Nabers",
+        "pos": "WR",
+        "proTeam": "NYG",
+        "injury": ""
+      },
+      {
+        "name": "Bhayshul Tuten",
+        "pos": "RB",
+        "proTeam": "JAX",
+        "injury": "OUT"
+      },
+      {
+        "name": "Jordan Love",
+        "pos": "QB",
+        "proTeam": "GB",
+        "injury": ""
+      },
+      {
+        "name": "Jonah Coleman",
+        "pos": "RB",
+        "proTeam": "DEN",
+        "injury": ""
+      },
+      {
+        "name": "Kaleb Johnson",
+        "pos": "RB",
+        "proTeam": "GB",
+        "injury": ""
+      },
+      {
+        "name": "Commanders D/ST",
+        "pos": "D/ST",
+        "proTeam": "WSH",
+        "injury": ""
+      },
+      {
+        "name": "Ted Hurst III",
+        "pos": "WR",
+        "proTeam": "TB",
+        "injury": ""
+      },
+      {
+        "name": "Konata Mumpfield",
+        "pos": "WR",
+        "proTeam": "LAR",
+        "injury": ""
+      },
+      {
+        "name": "Deshaun Watson",
+        "pos": "QB",
+        "proTeam": "CLE",
+        "injury": "OUT"
+      },
+      {
+        "name": "Darren Waller",
+        "pos": "TE",
+        "proTeam": "CAR",
+        "injury": ""
+      },
+      {
+        "name": "Bam Knight",
+        "pos": "RB",
+        "proTeam": "ARI",
+        "injury": "DOUBTFUL"
+      }
+    ],
+    "3": [
+      {
+        "name": "Christian McCaffrey",
+        "pos": "RB",
+        "proTeam": "SF",
+        "injury": ""
+      },
+      {
+        "name": "Zay Flowers",
+        "pos": "WR",
+        "proTeam": "BAL",
+        "injury": ""
+      },
+      {
+        "name": "Jaylen Warren",
+        "pos": "RB",
+        "proTeam": "PIT",
+        "injury": ""
+      },
+      {
+        "name": "Alvin Kamara",
+        "pos": "RB",
+        "proTeam": "NO",
+        "injury": ""
+      },
+      {
+        "name": "Jaguars D/ST",
+        "pos": "D/ST",
+        "proTeam": "JAX",
+        "injury": ""
+      },
+      {
+        "name": "Jakobi Meyers",
+        "pos": "WR",
+        "proTeam": "JAX",
+        "injury": ""
+      },
+      {
+        "name": "Ryan Flournoy",
+        "pos": "WR",
+        "proTeam": "DAL",
+        "injury": ""
+      },
+      {
+        "name": "DeMario Douglas",
+        "pos": "WR",
+        "proTeam": "NE",
+        "injury": ""
+      },
+      {
+        "name": "Kirk Cousins",
+        "pos": "QB",
+        "proTeam": "MIN",
+        "injury": ""
+      },
+      {
+        "name": "Jalen Coker",
+        "pos": "WR",
+        "proTeam": "CAR",
+        "injury": ""
+      },
+      {
+        "name": "Kyren Williams",
+        "pos": "RB",
+        "proTeam": "LAR",
+        "injury": "QUESTIONABLE"
+      },
+      {
+        "name": "Brenton Strange",
+        "pos": "TE",
+        "proTeam": "JAX",
+        "injury": "QUESTIONABLE"
+      },
+      {
+        "name": "Marvin Harrison Jr.",
+        "pos": "WR",
+        "proTeam": "HOU",
+        "injury": ""
+      },
+      {
+        "name": "Austin Ekeler",
+        "pos": "RB",
+        "proTeam": "WSH",
+        "injury": ""
+      }
+    ],
+    "4": [
+      {
+        "name": "Ja'Marr Chase",
+        "pos": "WR",
+        "proTeam": "CIN",
+        "injury": ""
+      },
+      {
+        "name": "Rashee Rice",
+        "pos": "WR",
+        "proTeam": "KC",
+        "injury": ""
+      },
+      {
+        "name": "Stefon Diggs",
+        "pos": "WR",
+        "proTeam": "WSH",
+        "injury": ""
+      },
+      {
+        "name": "Jared Goff",
+        "pos": "QB",
+        "proTeam": "DET",
+        "injury": ""
+      },
+      {
+        "name": "Germie Bernard",
+        "pos": "WR",
+        "proTeam": "PIT",
+        "injury": ""
+      },
+      {
+        "name": "Kaelon Black",
+        "pos": "RB",
+        "proTeam": "SF",
+        "injury": ""
+      },
+      {
+        "name": "Davante Adams",
+        "pos": "WR",
+        "proTeam": "LAR",
+        "injury": "INJURY_RESERVE"
+      },
+      {
+        "name": "Travis Kelce",
+        "pos": "TE",
+        "proTeam": "KC",
+        "injury": ""
+      },
+      {
+        "name": "Steelers D/ST",
+        "pos": "D/ST",
+        "proTeam": "PIT",
+        "injury": ""
+      },
+      {
+        "name": "Kenny Gainwell",
+        "pos": "RB",
+        "proTeam": "TB",
+        "injury": "QUESTIONABLE"
+      },
+      {
+        "name": "Cam Skattebo",
+        "pos": "RB",
+        "proTeam": "NYG",
+        "injury": "QUESTIONABLE"
+      },
+      {
+        "name": "Roman Wilson",
+        "pos": "WR",
+        "proTeam": "PIT",
+        "injury": ""
+      },
+      {
+        "name": "Brandon Aiyuk",
+        "pos": "WR",
+        "proTeam": "FA",
+        "injury": ""
+      },
+      {
+        "name": "Dylan Sampson",
+        "pos": "RB",
+        "proTeam": "CLE",
+        "injury": ""
+      }
+    ],
+    "5": [
+      {
+        "name": "Jaxon Smith-Njigba",
+        "pos": "WR",
+        "proTeam": "SEA",
+        "injury": ""
+      },
+      {
+        "name": "Josh Allen",
+        "pos": "QB",
+        "proTeam": "BUF",
+        "injury": ""
+      },
+      {
+        "name": "George Kittle",
+        "pos": "TE",
+        "proTeam": "SF",
+        "injury": ""
+      },
+      {
+        "name": "Javonte Williams",
+        "pos": "RB",
+        "proTeam": "DAL",
+        "injury": ""
+      },
+      {
+        "name": "Rhamondre Stevenson",
+        "pos": "RB",
+        "proTeam": "NE",
+        "injury": ""
+      },
+      {
+        "name": "DK Metcalf",
+        "pos": "WR",
+        "proTeam": "PIT",
+        "injury": ""
+      },
+      {
+        "name": "Khalil Shakir",
+        "pos": "WR",
+        "proTeam": "BUF",
+        "injury": ""
+      },
+      {
+        "name": "Zach Charbonnet",
+        "pos": "RB",
+        "proTeam": "SEA",
+        "injury": ""
+      },
+      {
+        "name": "Keon Coleman",
+        "pos": "WR",
+        "proTeam": "BUF",
+        "injury": ""
+      },
+      {
+        "name": "49ers D/ST",
+        "pos": "D/ST",
+        "proTeam": "SF",
+        "injury": ""
+      },
+      {
+        "name": "Pat Freiermuth",
+        "pos": "TE",
+        "proTeam": "PIT",
+        "injury": ""
+      },
+      {
+        "name": "Samaje Perine",
+        "pos": "RB",
+        "proTeam": "CIN",
+        "injury": ""
+      },
+      {
+        "name": "Xavier Worthy",
+        "pos": "WR",
+        "proTeam": "KC",
+        "injury": ""
+      },
+      {
+        "name": "Justice Hill",
+        "pos": "RB",
+        "proTeam": "BAL",
+        "injury": ""
+      }
+    ],
+    "6": [
+      {
+        "name": "Puka Nacua",
+        "pos": "WR",
+        "proTeam": "LAR",
+        "injury": "INJURY_RESERVE"
+      },
+      {
+        "name": "Ashton Jeanty",
+        "pos": "RB",
+        "proTeam": "LV",
+        "injury": ""
+      },
+      {
+        "name": "Jeremiyah Love",
+        "pos": "RB",
+        "proTeam": "ARI",
+        "injury": "INJURY_RESERVE"
+      },
+      {
+        "name": "Quinshon Judkins",
+        "pos": "RB",
+        "proTeam": "CLE",
+        "injury": ""
+      },
+      {
+        "name": "Tee Higgins",
+        "pos": "WR",
+        "proTeam": "CIN",
+        "injury": "OUT"
+      },
+      {
+        "name": "Jayden Daniels",
+        "pos": "QB",
+        "proTeam": "WSH",
+        "injury": ""
+      },
+      {
+        "name": "Josh Jacobs",
+        "pos": "RB",
+        "proTeam": "GB",
+        "injury": "OUT"
+      },
+      {
+        "name": "Tyler Shough",
+        "pos": "QB",
+        "proTeam": "NO",
+        "injury": "QUESTIONABLE"
+      },
+      {
+        "name": "Adonai Mitchell",
+        "pos": "WR",
+        "proTeam": "NYJ",
+        "injury": ""
+      },
+      {
+        "name": "Rashod Bateman",
+        "pos": "WR",
+        "proTeam": "BAL",
+        "injury": ""
+      },
+      {
+        "name": "Keenan Allen",
+        "pos": "WR",
+        "proTeam": "SF",
+        "injury": ""
+      },
+      {
+        "name": "Buccaneers D/ST",
+        "pos": "D/ST",
+        "proTeam": "TB",
+        "injury": ""
+      },
+      {
+        "name": "Dalton Kincaid",
+        "pos": "TE",
+        "proTeam": "BUF",
+        "injury": ""
+      },
+      {
+        "name": "Chris Rodriguez Jr.",
+        "pos": "RB",
+        "proTeam": "JAX",
+        "injury": ""
+      }
+    ],
+    "7": [
+      {
+        "name": "James Cook III",
+        "pos": "RB",
+        "proTeam": "BUF",
+        "injury": ""
+      },
+      {
+        "name": "Derrick Henry",
+        "pos": "RB",
+        "proTeam": "BAL",
+        "injury": ""
+      },
+      {
+        "name": "Emeka Egbuka",
+        "pos": "WR",
+        "proTeam": "TB",
+        "injury": ""
+      },
+      {
+        "name": "Bucky Irving",
+        "pos": "RB",
+        "proTeam": "TB",
+        "injury": ""
+      },
+      {
+        "name": "Patrick Mahomes",
+        "pos": "QB",
+        "proTeam": "KC",
+        "injury": ""
+      },
+      {
+        "name": "Seahawks D/ST",
+        "pos": "D/ST",
+        "proTeam": "SEA",
+        "injury": ""
+      },
+      {
+        "name": "Denzel Boston",
+        "pos": "WR",
+        "proTeam": "CLE",
+        "injury": "OUT"
+      },
+      {
+        "name": "Mike Gesicki",
+        "pos": "TE",
+        "proTeam": "CIN",
+        "injury": ""
+      },
+      {
+        "name": "Kalif Raymond",
+        "pos": "WR",
+        "proTeam": "CHI",
+        "injury": ""
+      },
+      {
+        "name": "Cooper Kupp",
+        "pos": "WR",
+        "proTeam": "SEA",
+        "injury": ""
+      },
+      {
+        "name": "C.J. Stroud",
+        "pos": "QB",
+        "proTeam": "HOU",
+        "injury": ""
+      },
+      {
+        "name": "Caleb Douglas",
+        "pos": "WR",
+        "proTeam": "MIA",
+        "injury": ""
+      },
+      {
+        "name": "Xavier Hutchinson",
+        "pos": "WR",
+        "proTeam": "HOU",
+        "injury": ""
+      },
+      {
+        "name": "Jets D/ST",
+        "pos": "D/ST",
+        "proTeam": "NYJ",
+        "injury": ""
+      }
+    ],
+    "8": [
+      {
+        "name": "Jahmyr Gibbs",
+        "pos": "RB",
+        "proTeam": "DET",
+        "injury": ""
+      },
+      {
+        "name": "Drake London",
+        "pos": "WR",
+        "proTeam": "ATL",
+        "injury": ""
+      },
+      {
+        "name": "Trey McBride",
+        "pos": "TE",
+        "proTeam": "ARI",
+        "injury": ""
+      },
+      {
+        "name": "Jaylen Waddle",
+        "pos": "WR",
+        "proTeam": "DEN",
+        "injury": ""
+      },
+      {
+        "name": "Mike Evans",
+        "pos": "WR",
+        "proTeam": "SF",
+        "injury": ""
+      },
+      {
+        "name": "Caleb Williams",
+        "pos": "QB",
+        "proTeam": "CHI",
+        "injury": "QUESTIONABLE"
+      },
+      {
+        "name": "Kyle Monangai",
+        "pos": "RB",
+        "proTeam": "CHI",
+        "injury": ""
+      },
+      {
+        "name": "Jadarian Price",
+        "pos": "RB",
+        "proTeam": "SEA",
+        "injury": ""
+      },
+      {
+        "name": "Josh Downs",
+        "pos": "WR",
+        "proTeam": "KC",
+        "injury": ""
+      },
+      {
+        "name": "Giants D/ST",
+        "pos": "D/ST",
+        "proTeam": "NYG",
+        "injury": ""
+      },
+      {
+        "name": "Ladd McConkey",
+        "pos": "WR",
+        "proTeam": "LAC",
+        "injury": ""
+      },
+      {
+        "name": "Rome Odunze",
+        "pos": "WR",
+        "proTeam": "CHI",
+        "injury": ""
+      },
+      {
+        "name": "Jonathan Taylor",
+        "pos": "RB",
+        "proTeam": "IND",
+        "injury": ""
+      },
+      {
+        "name": "Dallas Goedert",
+        "pos": "TE",
+        "proTeam": "PHI",
+        "injury": "QUESTIONABLE"
+      }
+    ],
+    "9": [
+      {
+        "name": "Tetairoa McMillan",
+        "pos": "WR",
+        "proTeam": "CAR",
+        "injury": ""
+      },
+      {
+        "name": "Sam LaPorta",
+        "pos": "TE",
+        "proTeam": "DET",
+        "injury": ""
+      },
+      {
+        "name": "Trevor Lawrence",
+        "pos": "QB",
+        "proTeam": "JAX",
+        "injury": ""
+      },
+      {
+        "name": "Ollie Gordon II",
+        "pos": "RB",
+        "proTeam": "MIA",
+        "injury": ""
+      },
+      {
+        "name": "Jordan Mason",
+        "pos": "RB",
+        "proTeam": "MIN",
+        "injury": ""
+      },
+      {
+        "name": "Woody Marks",
+        "pos": "RB",
+        "proTeam": "HOU",
+        "injury": ""
+      },
+      {
+        "name": "Harold Fannin Jr.",
+        "pos": "TE",
+        "proTeam": "CLE",
+        "injury": ""
+      },
+      {
+        "name": "Jacory Croskey-Merritt",
+        "pos": "RB",
+        "proTeam": "WSH",
+        "injury": ""
+      },
+      {
+        "name": "Jordyn Tyson",
+        "pos": "WR",
+        "proTeam": "NO",
+        "injury": ""
+      },
+      {
+        "name": "D'Andre Swift",
+        "pos": "RB",
+        "proTeam": "CHI",
+        "injury": ""
+      },
+      {
+        "name": "Carnell Tate",
+        "pos": "WR",
+        "proTeam": "TEN",
+        "injury": ""
+      },
+      {
+        "name": "DJ Moore",
+        "pos": "WR",
+        "proTeam": "BUF",
+        "injury": ""
+      },
+      {
+        "name": "Rams D/ST",
+        "pos": "D/ST",
+        "proTeam": "LAR",
+        "injury": ""
+      },
+      {
+        "name": "Brian Thomas Jr.",
+        "pos": "WR",
+        "proTeam": "JAX",
+        "injury": ""
+      }
+    ],
+    "10": [
+      {
+        "name": "CeeDee Lamb",
+        "pos": "WR",
+        "proTeam": "DAL",
+        "injury": ""
+      },
+      {
+        "name": "Justin Jefferson",
+        "pos": "WR",
+        "proTeam": "MIN",
+        "injury": ""
+      },
+      {
+        "name": "Travis Etienne Jr.",
+        "pos": "RB",
+        "proTeam": "NO",
+        "injury": ""
+      },
+      {
+        "name": "George Pickens",
+        "pos": "WR",
+        "proTeam": "DAL",
+        "injury": ""
+      },
+      {
+        "name": "Jameson Williams",
+        "pos": "WR",
+        "proTeam": "DET",
+        "injury": ""
+      },
+      {
+        "name": "Tony Pollard",
+        "pos": "RB",
+        "proTeam": "TEN",
+        "injury": ""
+      },
+      {
+        "name": "Matthew Stafford",
+        "pos": "QB",
+        "proTeam": "LAR",
+        "injury": ""
+      },
+      {
+        "name": "Blake Corum",
+        "pos": "RB",
+        "proTeam": "LAR",
+        "injury": ""
+      },
+      {
+        "name": "Jordan Addison",
+        "pos": "WR",
+        "proTeam": "MIN",
+        "injury": "OUT"
+      },
+      {
+        "name": "Kyle Pitts Sr.",
+        "pos": "TE",
+        "proTeam": "ATL",
+        "injury": ""
+      },
+      {
+        "name": "Braelon Allen",
+        "pos": "RB",
+        "proTeam": "NYJ",
+        "injury": ""
+      },
+      {
+        "name": "Broncos D/ST",
+        "pos": "D/ST",
+        "proTeam": "DEN",
+        "injury": ""
+      },
+      {
+        "name": "Bo Nix",
+        "pos": "QB",
+        "proTeam": "DEN",
+        "injury": ""
+      },
+      {
+        "name": "T.J. Hockenson",
+        "pos": "TE",
+        "proTeam": "MIN",
+        "injury": ""
+      }
+    ],
+    "11": [
+      {
+        "name": "Chase Brown",
+        "pos": "RB",
+        "proTeam": "CIN",
+        "injury": ""
+      },
+      {
+        "name": "Omarion Hampton",
+        "pos": "RB",
+        "proTeam": "LAC",
+        "injury": ""
+      },
+      {
+        "name": "Nico Collins",
+        "pos": "WR",
+        "proTeam": "HOU",
+        "injury": ""
+      },
+      {
+        "name": "DeVonta Smith",
+        "pos": "WR",
+        "proTeam": "PHI",
+        "injury": "QUESTIONABLE"
+      },
+      {
+        "name": "Christian Watson",
+        "pos": "WR",
+        "proTeam": "GB",
+        "injury": "QUESTIONABLE"
+      },
+      {
+        "name": "Dak Prescott",
+        "pos": "QB",
+        "proTeam": "DAL",
+        "injury": ""
+      },
+      {
+        "name": "Tucker Kraft",
+        "pos": "TE",
+        "proTeam": "GB",
+        "injury": ""
+      },
+      {
+        "name": "Aaron Jones Sr.",
+        "pos": "RB",
+        "proTeam": "MIN",
+        "injury": ""
+      },
+      {
+        "name": "Isaiah Likely",
+        "pos": "TE",
+        "proTeam": "NYG",
+        "injury": ""
+      },
+      {
+        "name": "KC Concepcion",
+        "pos": "WR",
+        "proTeam": "CLE",
+        "injury": ""
+      },
+      {
+        "name": "Drake Maye",
+        "pos": "QB",
+        "proTeam": "NE",
+        "injury": "OUT"
+      },
+      {
+        "name": "Rico Dowdle",
+        "pos": "RB",
+        "proTeam": "PIT",
+        "injury": ""
+      },
+      {
+        "name": "Pat Bryant",
+        "pos": "WR",
+        "proTeam": "DEN",
+        "injury": ""
+      },
+      {
+        "name": "Bengals D/ST",
+        "pos": "D/ST",
+        "proTeam": "CIN",
+        "injury": ""
+      }
+    ],
+    "12": [
+      {
+        "name": "Saquon Barkley",
+        "pos": "RB",
+        "proTeam": "PHI",
+        "injury": "QUESTIONABLE"
+      },
+      {
+        "name": "A.J. Brown",
+        "pos": "WR",
+        "proTeam": "NE",
+        "injury": "INJURY_RESERVE"
+      },
+      {
+        "name": "Joe Burrow",
+        "pos": "QB",
+        "proTeam": "CIN",
+        "injury": "QUESTIONABLE"
+      },
+      {
+        "name": "Deebo Samuel Sr.",
+        "pos": "WR",
+        "proTeam": "SF",
+        "injury": "QUESTIONABLE"
+      },
+      {
+        "name": "Devaughn Vele",
+        "pos": "WR",
+        "proTeam": "NO",
+        "injury": ""
+      },
+      {
+        "name": "Courtland Sutton",
+        "pos": "WR",
+        "proTeam": "DEN",
+        "injury": ""
+      },
+      {
+        "name": "Tyler Allgeier",
+        "pos": "RB",
+        "proTeam": "ARI",
+        "injury": ""
+      },
+      {
+        "name": "Emanuel Wilson",
+        "pos": "RB",
+        "proTeam": "SEA",
+        "injury": ""
+      },
+      {
+        "name": "Tez Johnson",
+        "pos": "WR",
+        "proTeam": "TB",
+        "injury": ""
+      },
+      {
+        "name": "Jahan Dotson",
+        "pos": "WR",
+        "proTeam": "ATL",
+        "injury": "OUT"
+      },
+      {
+        "name": "Chig Okonkwo",
+        "pos": "TE",
+        "proTeam": "WSH",
+        "injury": ""
+      },
+      {
+        "name": "Bills D/ST",
+        "pos": "D/ST",
+        "proTeam": "BUF",
+        "injury": ""
+      },
+      {
+        "name": "Breece Hall",
+        "pos": "RB",
+        "proTeam": "NYJ",
+        "injury": ""
+      },
+      {
+        "name": "Travis Hunter",
+        "pos": "WR",
+        "proTeam": "JAX",
+        "injury": ""
+      }
+    ]
+  },
+  "trades": [
+    {
+      "id": "0fc9684a-0dce-4b61-bb99-6f752a6a3494",
+      "date": "2026-09-10T16:47:16.997Z",
+      "week": 1,
+      "teams": [
+        1,
+        12
+      ],
+      "items": [
+        {
+          "playerId": 4432620,
+          "playerName": "Parker Washington",
+          "pos": "WR",
+          "proTeam": "JAX",
+          "fromEspnId": 12,
+          "toEspnId": 1
+        },
+        {
+          "playerId": 4362619,
+          "playerName": "Chris Rodriguez Jr.",
+          "pos": "RB",
+          "proTeam": "JAX",
+          "fromEspnId": 1,
+          "toEspnId": 12
+        },
+        {
+          "playerId": 4362249,
+          "playerName": "Jayden Reed",
+          "pos": "WR",
+          "proTeam": "GB",
+          "fromEspnId": 1,
+          "toEspnId": 12
+        }
+      ],
+      "detailKnown": true
+    },
+    {
+      "id": "d9724b5f-e530-496b-9544-e1a12f0f0acf",
+      "date": "2026-09-13T15:44:41.745Z",
+      "week": 1,
+      "teams": [
+        4,
+        9
+      ],
+      "items": [
+        {
+          "playerId": 4241985,
+          "playerName": "J.K. Dobbins",
+          "pos": "RB",
+          "proTeam": "DEN",
+          "fromEspnId": 9,
+          "toEspnId": 4
+        },
+        {
+          "playerId": 4429022,
+          "playerName": "Kayshon Boutte",
+          "pos": "WR",
+          "proTeam": "HOU",
+          "fromEspnId": 9,
+          "toEspnId": 4
+        },
+        {
+          "playerId": 4870795,
+          "playerName": "Makai Lemon",
+          "pos": "WR",
+          "proTeam": "PHI",
+          "fromEspnId": 4,
+          "toEspnId": 9
+        },
+        {
+          "playerId": 4429059,
+          "playerName": "Woody Marks",
+          "pos": "RB",
+          "proTeam": "HOU",
+          "fromEspnId": 4,
+          "toEspnId": 9
+        }
+      ],
+      "detailKnown": true
+    },
+    {
+      "id": "eacd6e93-a60e-40bc-b82e-ef8eaf6da98f",
+      "date": "2026-10-09T15:23:52.344Z",
+      "week": 5,
+      "teams": [
+        9,
+        12
+      ],
+      "items": [
+        {
+          "playerId": 4701936,
+          "playerName": "Matthew Golden",
+          "pos": "WR",
+          "proTeam": "GB",
+          "fromEspnId": 12,
+          "toEspnId": 9
+        },
+        {
+          "playerId": 4360569,
+          "playerName": "Jordan Mason",
+          "pos": "RB",
+          "proTeam": "MIN",
+          "fromEspnId": 12,
+          "toEspnId": 9
+        },
+        {
+          "playerId": 4427366,
+          "playerName": "Breece Hall",
+          "pos": "RB",
+          "proTeam": "NYJ",
+          "fromEspnId": 9,
+          "toEspnId": 12
+        },
+        {
+          "playerId": 4569559,
+          "playerName": "Devaughn Vele",
+          "pos": "WR",
+          "proTeam": "NO",
+          "fromEspnId": 9,
+          "toEspnId": 12
+        },
+        {
+          "playerId": 3128429,
+          "playerName": "Courtland Sutton",
+          "pos": "WR",
+          "proTeam": "DEN",
+          "fromEspnId": 9,
+          "toEspnId": 12
+        }
+      ],
+      "detailKnown": true
+    },
+    {
+      "id": "1d97535e-4c13-4878-8277-c2ec836c125d",
+      "date": "2026-10-21T00:34:05.817Z",
+      "week": 7,
+      "teams": [
+        4,
+        2
+      ],
+      "items": [
+        {
+          "playerId": 4697815,
+          "playerName": "Rachaad White",
+          "pos": "RB",
+          "proTeam": "WSH",
+          "fromEspnId": 2,
+          "toEspnId": 4
+        },
+        {
+          "playerId": 4695883,
+          "playerName": "Jalen Coker",
+          "pos": "WR",
+          "proTeam": "CAR",
+          "fromEspnId": 2,
+          "toEspnId": 4
+        },
+        {
+          "playerId": 4599739,
+          "playerName": "Kendre Miller",
+          "pos": "RB",
+          "proTeam": "NO",
+          "fromEspnId": 4,
+          "toEspnId": 2
+        }
+      ],
+      "detailKnown": true
+    },
+    {
+      "id": "16f07cb7-eaa9-4d98-a371-7a0b35ecbc3d",
+      "date": "2026-10-20T23:28:03.125Z",
+      "week": 7,
+      "teams": [
+        11,
+        4
+      ],
+      "items": [
+        {
+          "playerId": 4431452,
+          "playerName": "Drake Maye",
+          "pos": "QB",
+          "proTeam": "NE",
+          "fromEspnId": 4,
+          "toEspnId": 11
+        },
+        {
+          "playerId": 4038815,
+          "playerName": "Rico Dowdle",
+          "pos": "RB",
+          "proTeam": "PIT",
+          "fromEspnId": 4,
+          "toEspnId": 11
+        },
+        {
+          "playerId": 4697815,
+          "playerName": "Rachaad White",
+          "pos": "RB",
+          "proTeam": "WSH",
+          "fromEspnId": 11,
+          "toEspnId": 4
+        },
+        {
+          "playerId": 4695883,
+          "playerName": "Jalen Coker",
+          "pos": "WR",
+          "proTeam": "CAR",
+          "fromEspnId": 11,
+          "toEspnId": 4
+        }
+      ],
+      "detailKnown": true
+    },
+    {
+      "id": "7eda8ae2-f75d-4096-a4fd-abc7d8e298a9",
+      "date": "2026-11-08T14:23:08.638Z",
+      "week": 9,
+      "teams": [
+        1,
+        5
+      ],
+      "items": [
+        {
+          "playerId": 4361741,
+          "playerName": "Brock Purdy",
+          "pos": "QB",
+          "proTeam": "SF",
+          "fromEspnId": 5,
+          "toEspnId": 1
+        },
+        {
+          "playerId": 4360761,
+          "playerName": "Michael Wilson",
+          "pos": "WR",
+          "proTeam": "ARI",
+          "fromEspnId": 1,
+          "toEspnId": 5
+        }
+      ],
+      "detailKnown": true
+    },
+    {
+      "id": "22e2be00-bbb1-45ca-88b0-4666a72f0b26",
+      "date": "2026-11-15T01:19:32.842Z",
+      "week": 10,
+      "teams": [
+        4,
+        5
+      ],
+      "items": [
+        {
+          "playerId": 15847,
+          "playerName": "Travis Kelce",
+          "pos": "TE",
+          "proTeam": "KC",
+          "fromEspnId": 5,
+          "toEspnId": 4
+        },
+        {
+          "playerId": 4241985,
+          "playerName": "J.K. Dobbins",
+          "pos": "RB",
+          "proTeam": "DEN",
+          "fromEspnId": 4,
+          "toEspnId": 5
+        },
+        {
+          "playerId": 4430539,
+          "playerName": "Brenton Strange",
+          "pos": "TE",
+          "proTeam": "JAX",
+          "fromEspnId": 4,
+          "toEspnId": 5
+        }
+      ],
+      "detailKnown": true
+    },
+    {
+      "id": "2a1e9408-47fa-4fdb-9b15-99a4978d5ef8",
+      "date": "2026-11-18T15:27:15.626Z",
+      "week": 11,
+      "teams": [
+        4,
+        3
+      ],
+      "items": [
+        {
+          "playerId": 4371733,
+          "playerName": "Kenny Gainwell",
+          "pos": "RB",
+          "proTeam": "TB",
+          "fromEspnId": 3,
+          "toEspnId": 4
+        },
+        {
+          "playerId": 4696981,
+          "playerName": "Cam Skattebo",
+          "pos": "RB",
+          "proTeam": "NYG",
+          "fromEspnId": 3,
+          "toEspnId": 4
+        },
+        {
+          "playerId": 4695883,
+          "playerName": "Jalen Coker",
+          "pos": "WR",
+          "proTeam": "CAR",
+          "fromEspnId": 4,
+          "toEspnId": 3
+        },
+        {
+          "playerId": 4430737,
+          "playerName": "Kyren Williams",
+          "pos": "RB",
+          "proTeam": "LAR",
+          "fromEspnId": 4,
+          "toEspnId": 3
+        }
+      ],
+      "detailKnown": true
+    },
+    {
+      "id": "34b9dd6e-0651-47cd-a83b-dba37ca790d5",
+      "date": "2026-11-19T20:56:30.656Z",
+      "week": 11,
+      "teams": [
+        9,
+        1
+      ],
+      "items": [
+        {
+          "playerId": 4880281,
+          "playerName": "Jordyn Tyson",
+          "pos": "WR",
+          "proTeam": "NO",
+          "fromEspnId": 1,
+          "toEspnId": 9
+        },
+        {
+          "playerId": 4259545,
+          "playerName": "D'Andre Swift",
+          "pos": "RB",
+          "proTeam": "CHI",
+          "fromEspnId": 1,
+          "toEspnId": 9
+        },
+        {
+          "playerId": 4871023,
+          "playerName": "Carnell Tate",
+          "pos": "WR",
+          "proTeam": "TEN",
+          "fromEspnId": 1,
+          "toEspnId": 9
+        },
+        {
+          "playerId": 3915416,
+          "playerName": "DJ Moore",
+          "pos": "WR",
+          "proTeam": "BUF",
+          "fromEspnId": 1,
+          "toEspnId": 9
+        },
+        {
+          "playerId": 4701936,
+          "playerName": "Matthew Golden",
+          "pos": "WR",
+          "proTeam": "GB",
+          "fromEspnId": 9,
+          "toEspnId": 1
+        }
+      ],
+      "detailKnown": true
+    },
+    {
+      "id": "da67fe57-c691-484d-b477-28241eb25dc2",
+      "date": "2026-11-19T23:30:05.185Z",
+      "week": 11,
+      "teams": [
+        8,
+        9
+      ],
+      "items": [
+        {
+          "playerId": 4431299,
+          "playerName": "Rome Odunze",
+          "pos": "WR",
+          "proTeam": "CHI",
+          "fromEspnId": 9,
+          "toEspnId": 8
+        },
+        {
+          "playerId": 4242335,
+          "playerName": "Jonathan Taylor",
+          "pos": "RB",
+          "proTeam": "IND",
+          "fromEspnId": 9,
+          "toEspnId": 8
+        },
+        {
+          "playerId": 4880281,
+          "playerName": "Jordyn Tyson",
+          "pos": "WR",
+          "proTeam": "NO",
+          "fromEspnId": 8,
+          "toEspnId": 9
+        },
+        {
+          "playerId": 4259545,
+          "playerName": "D'Andre Swift",
+          "pos": "RB",
+          "proTeam": "CHI",
+          "fromEspnId": 8,
+          "toEspnId": 9
+        },
+        {
+          "playerId": 4871023,
+          "playerName": "Carnell Tate",
+          "pos": "WR",
+          "proTeam": "TEN",
+          "fromEspnId": 8,
+          "toEspnId": 9
+        },
+        {
+          "playerId": 3915416,
+          "playerName": "DJ Moore",
+          "pos": "WR",
+          "proTeam": "BUF",
+          "fromEspnId": 8,
+          "toEspnId": 9
+        }
+      ],
+      "detailKnown": true
+    }
+  ],
+  "tradeBlock": {
+    "1": {
+      "espnId": 1,
+      "teamName": "Dallas Cowboys",
+      "managerName": "DO",
+      "interesse": [
+        "WR"
+      ],
+      "negociaveis": [
+        {
+          "name": "D'Andre Swift",
+          "pos": "RB",
+          "proTeam": "CHI"
+        }
+      ],
+      "nota": "WR2",
+      "outros": "",
+      "updatedAt": "2026-11-13T20:17:50.542Z"
+    },
+    "4": {
+      "espnId": 4,
+      "teamName": "Tampa Bay Badidas",
+      "managerName": "Marcos",
+      "interesse": [
+        "RB"
+      ],
+      "negociaveis": [
+        {
+          "name": "Rashee Rice",
+          "pos": "WR",
+          "proTeam": "KC"
+        },
+        {
+          "name": "Stefon Diggs",
+          "pos": "WR",
+          "proTeam": "WSH"
+        },
+        {
+          "name": "Germie Bernard",
+          "pos": "WR",
+          "proTeam": "PIT"
+        },
+        {
+          "name": "Rachaad White",
+          "pos": "RB",
+          "proTeam": "WSH"
+        },
+        {
+          "name": "Seth McGowan",
+          "pos": "RB",
+          "proTeam": "IND"
+        },
+        {
+          "name": "Davante Adams",
+          "pos": "WR",
+          "proTeam": "LAR"
+        },
+        {
+          "name": "Kenny Gainwell",
+          "pos": "RB",
+          "proTeam": "TB"
+        },
+        {
+          "name": "Roman Wilson",
+          "pos": "WR",
+          "proTeam": "PIT"
+        }
+      ],
+      "nota": "Busco RB1 (top 10 ou top 20). Troco por WR (top 10 - Davante Adams ou top 20 - Rice).",
+      "outros": "",
+      "updatedAt": "2026-11-24T06:28:07.718Z"
+    },
+    "7": {
+      "espnId": 7,
+      "teamName": "BUCCS",
+      "managerName": "Leandro",
+      "interesse": [
+        "WR"
+      ],
+      "negociaveis": [
+        {
+          "name": "Emeka Egbuka",
+          "pos": "WR",
+          "proTeam": "TB"
+        },
+        {
+          "name": "Patrick Mahomes",
+          "pos": "QB",
+          "proTeam": "KC"
+        },
+        {
+          "name": "Kalif Raymond",
+          "pos": "WR",
+          "proTeam": "CHI"
+        },
+        {
+          "name": "Cooper Kupp",
+          "pos": "WR",
+          "proTeam": "SEA"
+        },
+        {
+          "name": "C.J. Stroud",
+          "pos": "QB",
+          "proTeam": "HOU"
+        },
+        {
+          "name": "Caleb Douglas",
+          "pos": "WR",
+          "proTeam": "MIA"
+        },
+        {
+          "name": "Xavier Hutchinson",
+          "pos": "WR",
+          "proTeam": "HOU"
+        },
+        {
+          "name": "Jets D/ST",
+          "pos": "D/ST",
+          "proTeam": "NYJ"
+        }
+      ],
+      "nota": "",
+      "outros": "",
+      "updatedAt": "2026-11-27T17:18:23.386Z"
+    }
+  },
+  "nflGames": {
+    "week": 13,
+    "games": [
+      {
+        "date": "2026-12-04T01:15Z",
+        "statusDetail": "12/3 - 8:15 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Prime Video",
+        "home": {
+          "name": "Los Angeles Rams",
+          "abbr": "LAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Kansas City Chiefs",
+          "abbr": "KC",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-06T18:00Z",
+        "statusDetail": "12/6 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "CBS",
+        "home": {
+          "name": "Atlanta Falcons",
+          "abbr": "ATL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Detroit Lions",
+          "abbr": "DET",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-06T18:00Z",
+        "statusDetail": "12/6 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Fox",
+        "home": {
+          "name": "Chicago Bears",
+          "abbr": "CHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Jacksonville Jaguars",
+          "abbr": "JAX",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-06T18:00Z",
+        "statusDetail": "12/6 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "CBS",
+        "home": {
+          "name": "Cleveland Browns",
+          "abbr": "CLE",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Cincinnati Bengals",
+          "abbr": "CIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-06T18:00Z",
+        "statusDetail": "12/6 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "CBS",
+        "home": {
+          "name": "Tennessee Titans",
+          "abbr": "TEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Washington Commanders",
+          "abbr": "WSH",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-06T18:00Z",
+        "statusDetail": "12/6 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Fox",
+        "home": {
+          "name": "New Orleans Saints",
+          "abbr": "NO",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Green Bay Packers",
+          "abbr": "GB",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-06T18:00Z",
+        "statusDetail": "12/6 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Fox",
+        "home": {
+          "name": "New York Giants",
+          "abbr": "NYG",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "San Francisco 49ers",
+          "abbr": "SF",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-06T18:00Z",
+        "statusDetail": "12/6 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "CBS",
+        "home": {
+          "name": "Tampa Bay Buccaneers",
+          "abbr": "TB",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Los Angeles Chargers",
+          "abbr": "LAC",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-06T21:05Z",
+        "statusDetail": "12/6 - 4:05 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Fox",
+        "home": {
+          "name": "Denver Broncos",
+          "abbr": "DEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Miami Dolphins",
+          "abbr": "MIA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-06T21:05Z",
+        "statusDetail": "12/6 - 4:05 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Fox",
+        "home": {
+          "name": "Arizona Cardinals",
+          "abbr": "ARI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Philadelphia Eagles",
+          "abbr": "PHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-06T21:25Z",
+        "statusDetail": "12/6 - 4:25 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "CBS",
+        "home": {
+          "name": "Minnesota Vikings",
+          "abbr": "MIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Carolina Panthers",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-06T21:25Z",
+        "statusDetail": "12/6 - 4:25 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "CBS",
+        "home": {
+          "name": "New England Patriots",
+          "abbr": "NE",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Buffalo Bills",
+          "abbr": "BUF",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-07T01:20Z",
+        "statusDetail": "12/6 - 8:20 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "NBC",
+        "home": {
+          "name": "Pittsburgh Steelers",
+          "abbr": "PIT",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Houston Texans",
+          "abbr": "HOU",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-08T01:15Z",
+        "statusDetail": "12/7 - 8:15 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "ESPN/ABC",
+        "home": {
+          "name": "Seattle Seahawks",
+          "abbr": "SEA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Dallas Cowboys",
+          "abbr": "DAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+          "score": "0"
+        }
+      }
+    ],
+    "updatedAt": "2026-12-01T08:34:18.278Z"
+  }
+}
