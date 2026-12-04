@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T08:17:00.804Z",
+  "updatedAt": "2026-12-04T08:34:18.424Z",
   "teams": {
     "1": {
       "abbrev": "DC",
@@ -8,30 +8,6 @@
       "espnName": "Dallas Cowboys",
       "owner": "Daniel Di Giovanni",
       "seed": 7
-    },
-    "10": {
-      "abbrev": "NOLA",
-      "calendarName": "João novo",
-      "espnId": 10,
-      "espnName": "Saints",
-      "owner": "Joao Mesquita",
-      "seed": 9
-    },
-    "11": {
-      "abbrev": "NTM",
-      "calendarName": "Nayla",
-      "espnId": 11,
-      "espnName": "NaylaTM",
-      "owner": "Nayla Tavares",
-      "seed": 11
-    },
-    "12": {
-      "abbrev": "TFC",
-      "calendarName": "Breno",
-      "espnId": 12,
-      "espnName": "Tinoco FC",
-      "owner": "Breno Tinoco",
-      "seed": 12
     },
     "2": {
       "abbrev": "TN",
@@ -96,6 +72,30 @@
       "espnName": "LaPorta dos Desesperados",
       "owner": "joao justo",
       "seed": 3
+    },
+    "10": {
+      "abbrev": "NOLA",
+      "calendarName": "João novo",
+      "espnId": 10,
+      "espnName": "Saints",
+      "owner": "Joao Mesquita",
+      "seed": 9
+    },
+    "11": {
+      "abbrev": "NTM",
+      "calendarName": "Nayla",
+      "espnId": 11,
+      "espnName": "NaylaTM",
+      "owner": "Nayla Tavares",
+      "seed": 11
+    },
+    "12": {
+      "abbrev": "TFC",
+      "calendarName": "Breno",
+      "espnId": 12,
+      "espnName": "Tinoco FC",
+      "owner": "Breno Tinoco",
+      "seed": 12
     }
   },
   "history": [
@@ -1129,7 +1129,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     },
     {
       "week": 2,
@@ -1177,7 +1177,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     },
     {
       "week": 3,
@@ -1225,7 +1225,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     },
     {
       "week": 4,
@@ -1273,7 +1273,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     },
     {
       "week": 5,
@@ -1321,7 +1321,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     },
     {
       "week": 6,
@@ -1369,7 +1369,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     },
     {
       "week": 7,
@@ -1417,7 +1417,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     },
     {
       "week": 8,
@@ -1465,7 +1465,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     },
     {
       "week": 9,
@@ -1513,7 +1513,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     },
     {
       "week": 10,
@@ -1561,7 +1561,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     },
     {
       "week": 11,
@@ -1609,7 +1609,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     },
     {
       "week": 12,
@@ -1657,7 +1657,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-03T08:34:18.186Z"
+      "capturedAt": "2026-12-04T08:34:18.079Z"
     }
   ],
   "live": {
@@ -1666,26 +1666,26 @@
       {
         "home": 2,
         "away": 8,
-        "homeScore": 0,
+        "homeScore": 4.8,
         "awayScore": 0
       },
       {
         "home": 11,
         "away": 10,
         "homeScore": 0,
-        "awayScore": 0
+        "awayScore": 12
       },
       {
         "home": 3,
         "away": 9,
-        "homeScore": 0,
+        "homeScore": 2,
         "awayScore": 0
       },
       {
         "home": 1,
         "away": 6,
-        "homeScore": 0,
-        "awayScore": 0
+        "homeScore": 17.5,
+        "awayScore": 7.2
       },
       {
         "home": 5,
@@ -1697,11 +1697,11 @@
         "home": 7,
         "away": 4,
         "homeScore": 0,
-        "awayScore": 0
+        "awayScore": 4.9
       }
     ],
-    "note": "Os confrontos dessa semana ainda não começaram.",
-    "updatedAt": "2026-12-03T08:34:18.186Z"
+    "note": "5 de 6 confrontos já têm pontuação parcial; os demais ainda não começaram.",
+    "updatedAt": "2026-12-04T08:34:18.079Z"
   },
   "rosters": {
     "1": [
@@ -1834,12 +1834,6 @@
         "injury": ""
       },
       {
-        "name": "Commanders D/ST",
-        "pos": "D/ST",
-        "proTeam": "WSH",
-        "injury": ""
-      },
-      {
         "name": "Ted Hurst III",
         "pos": "WR",
         "proTeam": "TB",
@@ -1873,6 +1867,12 @@
         "name": "Makai Lemon",
         "pos": "WR",
         "proTeam": "PHI",
+        "injury": ""
+      },
+      {
+        "name": "Ameer Abdullah",
+        "pos": "RB",
+        "proTeam": "JAX",
         "injury": ""
       }
     ],
@@ -2039,12 +2039,12 @@
         "name": "Michael Pittman Jr.",
         "pos": "WR",
         "proTeam": "PIT",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
-        "name": "Tyrone Tracy Jr.",
+        "name": "RJ Harvey",
         "pos": "RB",
-        "proTeam": "NYG",
+        "proTeam": "DEN",
         "injury": "INJURY_RESERVE"
       }
     ],
@@ -2083,7 +2083,7 @@
         "name": "DK Metcalf",
         "pos": "WR",
         "proTeam": "PIT",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Khalil Shakir",
@@ -2225,7 +2225,7 @@
         "name": "James Cook III",
         "pos": "RB",
         "proTeam": "BUF",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Derrick Henry",
@@ -2279,7 +2279,7 @@
         "name": "Cooper Kupp",
         "pos": "WR",
         "proTeam": "SEA",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "C.J. Stroud",
@@ -2353,7 +2353,7 @@
         "name": "Jadarian Price",
         "pos": "RB",
         "proTeam": "SEA",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Josh Downs",
@@ -2380,16 +2380,16 @@
         "injury": ""
       },
       {
-        "name": "Cardinals D/ST",
-        "pos": "D/ST",
-        "proTeam": "ARI",
+        "name": "Tyler Warren",
+        "pos": "TE",
+        "proTeam": "IND",
         "injury": ""
       },
       {
-        "name": "RJ Harvey",
-        "pos": "RB",
-        "proTeam": "DEN",
-        "injury": "INJURY_RESERVE"
+        "name": "Lions D/ST",
+        "pos": "D/ST",
+        "proTeam": "DET",
+        "injury": ""
       }
     ],
     "9": [
@@ -2415,7 +2415,7 @@
         "name": "Ollie Gordon II",
         "pos": "RB",
         "proTeam": "MIA",
-        "injury": "QUESTIONABLE"
+        "injury": ""
       },
       {
         "name": "Jordan Mason",
@@ -2519,7 +2519,7 @@
         "name": "Matthew Stafford",
         "pos": "QB",
         "proTeam": "LAR",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Blake Corum",
@@ -2667,7 +2667,7 @@
         "name": "Joe Burrow",
         "pos": "QB",
         "proTeam": "CIN",
-        "injury": "QUESTIONABLE"
+        "injury": ""
       },
       {
         "name": "Deebo Samuel Sr.",
@@ -3338,21 +3338,21 @@
     "games": [
       {
         "date": "2026-12-04T01:15Z",
-        "statusDetail": "12/3 - 8:15 PM EST",
-        "state": "pre",
-        "completed": false,
+        "statusDetail": "Final",
+        "state": "post",
+        "completed": true,
         "network": "Prime Video",
         "home": {
           "name": "Los Angeles Rams",
           "abbr": "LAR",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-          "score": "0"
+          "score": "10"
         },
         "away": {
           "name": "Kansas City Chiefs",
           "abbr": "KC",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
-          "score": "0"
+          "score": "17"
         }
       },
       {
@@ -3603,6 +3603,6 @@
         }
       }
     ],
-    "updatedAt": "2026-12-03T08:34:18.215Z"
+    "updatedAt": "2026-12-04T08:34:18.112Z"
   }
 }
