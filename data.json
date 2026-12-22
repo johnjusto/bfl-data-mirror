@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T08:16:57.732Z",
+  "updatedAt": "2026-12-22T08:34:18.553Z",
   "teams": {
     "1": {
       "abbrev": "DC",
@@ -8,30 +8,6 @@
       "espnName": "Dallas Cowboys",
       "owner": "Daniel Di Giovanni",
       "seed": 7
-    },
-    "10": {
-      "abbrev": "NOLA",
-      "calendarName": "João novo",
-      "espnId": 10,
-      "espnName": "Saints",
-      "owner": "Joao Mesquita",
-      "seed": 9
-    },
-    "11": {
-      "abbrev": "NTM",
-      "calendarName": "Nayla",
-      "espnId": 11,
-      "espnName": "NaylaTM",
-      "owner": "Nayla Tavares",
-      "seed": 11
-    },
-    "12": {
-      "abbrev": "TFC",
-      "calendarName": "Breno",
-      "espnId": 12,
-      "espnName": "Tinoco FC",
-      "owner": "Breno Tinoco",
-      "seed": 12
     },
     "2": {
       "abbrev": "TN",
@@ -96,6 +72,30 @@
       "espnName": "LaPorta dos Desesperados",
       "owner": "joao justo",
       "seed": 3
+    },
+    "10": {
+      "abbrev": "NOLA",
+      "calendarName": "João novo",
+      "espnId": 10,
+      "espnName": "Saints",
+      "owner": "Joao Mesquita",
+      "seed": 9
+    },
+    "11": {
+      "abbrev": "NTM",
+      "calendarName": "Nayla",
+      "espnId": 11,
+      "espnName": "NaylaTM",
+      "owner": "Nayla Tavares",
+      "seed": 11
+    },
+    "12": {
+      "abbrev": "TFC",
+      "calendarName": "Breno",
+      "espnId": 12,
+      "espnName": "Tinoco FC",
+      "owner": "Breno Tinoco",
+      "seed": 12
     }
   },
   "history": [
@@ -1129,7 +1129,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 2,
@@ -1177,7 +1177,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 3,
@@ -1225,7 +1225,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 4,
@@ -1273,7 +1273,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 5,
@@ -1321,7 +1321,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 6,
@@ -1369,7 +1369,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 7,
@@ -1417,7 +1417,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 8,
@@ -1465,7 +1465,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 9,
@@ -1513,7 +1513,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 10,
@@ -1561,7 +1561,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 11,
@@ -1609,7 +1609,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 12,
@@ -1657,7 +1657,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 13,
@@ -1705,7 +1705,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     },
     {
       "week": 14,
@@ -1753,51 +1753,51 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-21T08:34:18.115Z"
+      "capturedAt": "2026-12-22T08:34:18.188Z"
     }
   ],
   "live": {
-    "week": 14,
+    "week": 16,
     "games": [
       {
-        "home": 5,
-        "away": 10,
-        "homeScore": 146.38,
-        "awayScore": 124.58
-      },
-      {
-        "home": 2,
-        "away": 3,
-        "homeScore": 93.67,
-        "awayScore": 39.74
-      },
-      {
         "home": 1,
-        "away": 7,
-        "homeScore": 162.17,
-        "awayScore": 83.17
+        "away": 4,
+        "homeScore": 0,
+        "awayScore": 0
       },
       {
-        "home": 8,
-        "away": 9,
-        "homeScore": 115.74,
-        "awayScore": 108.51
+        "home": 5,
+        "away": 2,
+        "homeScore": 0,
+        "awayScore": 0
       },
       {
-        "home": 4,
+        "home": 10,
+        "away": 8,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "home": 9,
+        "away": 11,
+        "homeScore": 0,
+        "awayScore": 0
+      },
+      {
+        "home": 7,
         "away": 6,
-        "homeScore": 93.74,
-        "awayScore": 87.44
+        "homeScore": 0,
+        "awayScore": 0
       },
       {
-        "home": 11,
+        "home": 3,
         "away": 12,
-        "homeScore": 98.35,
-        "awayScore": 47.83
+        "homeScore": 0,
+        "awayScore": 0
       }
     ],
-    "note": "Todos os confrontos dessa semana já têm pontuação parcial.",
-    "updatedAt": "2026-12-14T08:34:18.306Z"
+    "note": "Os confrontos dessa semana ainda não começaram.",
+    "updatedAt": "2026-12-22T08:34:18.188Z"
   },
   "rosters": {
     "1": [
@@ -2007,7 +2007,7 @@
         "name": "DeMario Douglas",
         "pos": "WR",
         "proTeam": "NE",
-        "injury": "QUESTIONABLE"
+        "injury": ""
       },
       {
         "name": "Kirk Cousins",
@@ -2055,7 +2055,7 @@
         "name": "Tank Dell",
         "pos": "WR",
         "proTeam": "HOU",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       }
     ],
     "4": [
@@ -2387,7 +2387,7 @@
         "name": "Xavier Hutchinson",
         "pos": "WR",
         "proTeam": "HOU",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Eagles D/ST",
@@ -2683,7 +2683,7 @@
         "name": "DeVonta Smith",
         "pos": "WR",
         "proTeam": "PHI",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Christian Watson",
@@ -3430,18 +3430,189 @@
     }
   },
   "nflGames": {
-    "week": 15,
+    "week": 16,
     "games": [
       {
-        "date": "2026-12-22T01:15Z",
-        "statusDetail": "12/21 - 8:15 PM EST",
+        "date": "2026-12-25T01:15Z",
+        "statusDetail": "12/24 - 8:15 PM EST",
         "state": "pre",
         "completed": false,
-        "network": "ESPN/ABC",
+        "network": "Prime Video",
         "home": {
-          "name": "Kansas City Chiefs",
-          "abbr": "KC",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+          "name": "Philadelphia Eagles",
+          "abbr": "PHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Houston Texans",
+          "abbr": "HOU",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-25T18:00Z",
+        "statusDetail": "12/25 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Netflix",
+        "home": {
+          "name": "Chicago Bears",
+          "abbr": "CHI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Green Bay Packers",
+          "abbr": "GB",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-25T21:30Z",
+        "statusDetail": "12/25 - 4:30 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Netflix",
+        "home": {
+          "name": "Denver Broncos",
+          "abbr": "DEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Buffalo Bills",
+          "abbr": "BUF",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-26T01:15Z",
+        "statusDetail": "12/25 - 8:15 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Fox",
+        "home": {
+          "name": "Seattle Seahawks",
+          "abbr": "SEA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Los Angeles Rams",
+          "abbr": "LAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-26T21:30Z",
+        "statusDetail": "12/26 - 4:30 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "NFL Net",
+        "home": {
+          "name": "Indianapolis Colts",
+          "abbr": "IND",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Cincinnati Bengals",
+          "abbr": "CIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-27T01:00Z",
+        "statusDetail": "12/26 - 8:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "NFL Net",
+        "home": {
+          "name": "Minnesota Vikings",
+          "abbr": "MIN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Washington Commanders",
+          "abbr": "WSH",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-27T18:00Z",
+        "statusDetail": "12/27 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "CBS",
+        "home": {
+          "name": "Atlanta Falcons",
+          "abbr": "ATL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Tampa Bay Buccaneers",
+          "abbr": "TB",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-27T18:00Z",
+        "statusDetail": "12/27 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Fox",
+        "home": {
+          "name": "Miami Dolphins",
+          "abbr": "MIA",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Los Angeles Chargers",
+          "abbr": "LAC",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-27T18:00Z",
+        "statusDetail": "12/27 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Fox",
+        "home": {
+          "name": "New Orleans Saints",
+          "abbr": "NO",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Arizona Cardinals",
+          "abbr": "ARI",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-27T18:00Z",
+        "statusDetail": "12/27 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "CBS",
+        "home": {
+          "name": "New York Jets",
+          "abbr": "NYJ",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
           "score": "0"
         },
         "away": {
@@ -3452,291 +3623,120 @@
         }
       },
       {
-        "date": "2026-12-18T01:15Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "Prime Video",
-        "home": {
-          "name": "Los Angeles Chargers",
-          "abbr": "LAC",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-          "score": "21"
-        },
-        "away": {
-          "name": "San Francisco 49ers",
-          "abbr": "SF",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-          "score": "31"
-        }
-      },
-      {
-        "date": "2026-12-19T22:00Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
+        "date": "2026-12-27T18:00Z",
+        "statusDetail": "12/27 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
         "network": "Fox",
         "home": {
-          "name": "Philadelphia Eagles",
-          "abbr": "PHI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-          "score": "17"
+          "name": "Pittsburgh Steelers",
+          "abbr": "PIT",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+          "score": "0"
         },
         "away": {
-          "name": "Seattle Seahawks",
-          "abbr": "SEA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-          "score": "25"
+          "name": "Carolina Panthers",
+          "abbr": "CAR",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+          "score": "0"
         }
       },
       {
-        "date": "2026-12-20T01:20Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
+        "date": "2026-12-27T18:00Z",
+        "statusDetail": "12/27 - 1:00 PM EST",
+        "state": "pre",
+        "completed": false,
         "network": "CBS",
         "home": {
-          "name": "Buffalo Bills",
-          "abbr": "BUF",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-          "score": "34"
-        },
-        "away": {
-          "name": "Chicago Bears",
-          "abbr": "CHI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-          "score": "28"
-        }
-      },
-      {
-        "date": "2026-12-20T18:00Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "Fox",
-        "home": {
-          "name": "Green Bay Packers",
-          "abbr": "GB",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-          "score": "28"
-        },
-        "away": {
-          "name": "Miami Dolphins",
-          "abbr": "MIA",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
-          "score": "7"
-        }
-      },
-      {
-        "date": "2026-12-20T18:00Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "CBS",
-        "home": {
-          "name": "Tennessee Titans",
-          "abbr": "TEN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
-          "score": "20"
-        },
-        "away": {
-          "name": "Indianapolis Colts",
-          "abbr": "IND",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-          "score": "14"
-        }
-      },
-      {
-        "date": "2026-12-20T18:00Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "CBS",
-        "home": {
-          "name": "New York Giants",
-          "abbr": "NYG",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
-          "score": "21"
+          "name": "Baltimore Ravens",
+          "abbr": "BAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+          "score": "0"
         },
         "away": {
           "name": "Cleveland Browns",
           "abbr": "CLE",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-          "score": "13"
+          "score": "0"
         }
       },
       {
-        "date": "2026-12-20T18:00Z",
-        "statusDetail": "Final/OT",
-        "state": "post",
-        "completed": true,
+        "date": "2026-12-27T21:05Z",
+        "statusDetail": "12/27 - 4:05 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "Fox",
+        "home": {
+          "name": "Las Vegas Raiders",
+          "abbr": "LV",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+          "score": "0"
+        },
+        "away": {
+          "name": "Tennessee Titans",
+          "abbr": "TEN",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+          "score": "0"
+        }
+      },
+      {
+        "date": "2026-12-27T21:25Z",
+        "statusDetail": "12/27 - 4:25 PM EST",
+        "state": "pre",
+        "completed": false,
         "network": "CBS",
         "home": {
-          "name": "Pittsburgh Steelers",
-          "abbr": "PIT",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-          "score": "13"
+          "name": "Kansas City Chiefs",
+          "abbr": "KC",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+          "score": "0"
         },
         "away": {
-          "name": "Baltimore Ravens",
-          "abbr": "BAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
-          "score": "13"
+          "name": "San Francisco 49ers",
+          "abbr": "SF",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+          "score": "0"
         }
       },
       {
-        "date": "2026-12-20T18:00Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "Fox",
+        "date": "2026-12-28T01:20Z",
+        "statusDetail": "12/27 - 8:20 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "NBC",
         "home": {
-          "name": "Tampa Bay Buccaneers",
-          "abbr": "TB",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-          "score": "20"
-        },
-        "away": {
-          "name": "New Orleans Saints",
-          "abbr": "NO",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-          "score": "32"
-        }
-      },
-      {
-        "date": "2026-12-20T18:00Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "Fox",
-        "home": {
-          "name": "Washington Commanders",
-          "abbr": "WSH",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-          "score": "21"
-        },
-        "away": {
-          "name": "Atlanta Falcons",
-          "abbr": "ATL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
-          "score": "22"
-        }
-      },
-      {
-        "date": "2026-12-20T18:00Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "Fox",
-        "home": {
-          "name": "Carolina Panthers",
-          "abbr": "CAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-          "score": "45"
-        },
-        "away": {
-          "name": "Cincinnati Bengals",
-          "abbr": "CIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-          "score": "20"
-        }
-      },
-      {
-        "date": "2026-12-20T18:00Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "CBS",
-        "home": {
-          "name": "Houston Texans",
-          "abbr": "HOU",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-          "score": "10"
+          "name": "Dallas Cowboys",
+          "abbr": "DAL",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+          "score": "0"
         },
         "away": {
           "name": "Jacksonville Jaguars",
           "abbr": "JAX",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-          "score": "16"
+          "score": "0"
         }
       },
       {
-        "date": "2026-12-20T21:05Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "Fox",
+        "date": "2026-12-29T01:15Z",
+        "statusDetail": "12/28 - 8:15 PM EST",
+        "state": "pre",
+        "completed": false,
+        "network": "ESPN/ABC",
         "home": {
-          "name": "Arizona Cardinals",
-          "abbr": "ARI",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-          "score": "14"
-        },
-        "away": {
-          "name": "New York Jets",
-          "abbr": "NYJ",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
-          "score": "35"
-        }
-      },
-      {
-        "date": "2026-12-20T21:25Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "CBS",
-        "home": {
-          "name": "Las Vegas Raiders",
-          "abbr": "LV",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-          "score": "30"
-        },
-        "away": {
-          "name": "Denver Broncos",
-          "abbr": "DEN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-          "score": "31"
-        }
-      },
-      {
-        "date": "2026-12-20T21:25Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "CBS",
-        "home": {
-          "name": "Los Angeles Rams",
-          "abbr": "LAR",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-          "score": "30"
-        },
-        "away": {
-          "name": "Dallas Cowboys",
-          "abbr": "DAL",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-          "score": "23"
-        }
-      },
-      {
-        "date": "2026-12-21T01:20Z",
-        "statusDetail": "Final",
-        "state": "post",
-        "completed": true,
-        "network": "NBC",
-        "home": {
-          "name": "Minnesota Vikings",
-          "abbr": "MIN",
-          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
-          "score": "24"
-        },
-        "away": {
           "name": "Detroit Lions",
           "abbr": "DET",
           "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
-          "score": "27"
+          "score": "0"
+        },
+        "away": {
+          "name": "New York Giants",
+          "abbr": "NYG",
+          "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+          "score": "0"
         }
       }
     ],
-    "updatedAt": "2026-12-21T08:34:18.148Z"
+    "updatedAt": "2026-12-22T08:34:18.232Z"
   }
 }
