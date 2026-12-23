@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T08:16:41.490Z",
+  "updatedAt": "2026-12-23T08:34:18.481Z",
   "teams": {
     "1": {
       "abbrev": "DC",
@@ -8,30 +8,6 @@
       "espnName": "Dallas Cowboys",
       "owner": "Daniel Di Giovanni",
       "seed": 7
-    },
-    "10": {
-      "abbrev": "NOLA",
-      "calendarName": "João novo",
-      "espnId": 10,
-      "espnName": "Saints",
-      "owner": "Joao Mesquita",
-      "seed": 9
-    },
-    "11": {
-      "abbrev": "NTM",
-      "calendarName": "Nayla",
-      "espnId": 11,
-      "espnName": "NaylaTM",
-      "owner": "Nayla Tavares",
-      "seed": 11
-    },
-    "12": {
-      "abbrev": "TFC",
-      "calendarName": "Breno",
-      "espnId": 12,
-      "espnName": "Tinoco FC",
-      "owner": "Breno Tinoco",
-      "seed": 12
     },
     "2": {
       "abbrev": "TN",
@@ -96,6 +72,30 @@
       "espnName": "LaPorta dos Desesperados",
       "owner": "joao justo",
       "seed": 3
+    },
+    "10": {
+      "abbrev": "NOLA",
+      "calendarName": "João novo",
+      "espnId": 10,
+      "espnName": "Saints",
+      "owner": "Joao Mesquita",
+      "seed": 9
+    },
+    "11": {
+      "abbrev": "NTM",
+      "calendarName": "Nayla",
+      "espnId": 11,
+      "espnName": "NaylaTM",
+      "owner": "Nayla Tavares",
+      "seed": 11
+    },
+    "12": {
+      "abbrev": "TFC",
+      "calendarName": "Breno",
+      "espnId": 12,
+      "espnName": "Tinoco FC",
+      "owner": "Breno Tinoco",
+      "seed": 12
     }
   },
   "history": [
@@ -1129,7 +1129,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.133Z"
     },
     {
       "week": 2,
@@ -1177,7 +1177,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.133Z"
     },
     {
       "week": 3,
@@ -1225,7 +1225,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.133Z"
     },
     {
       "week": 4,
@@ -1273,7 +1273,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.134Z"
     },
     {
       "week": 5,
@@ -1321,7 +1321,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.134Z"
     },
     {
       "week": 6,
@@ -1369,7 +1369,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.134Z"
     },
     {
       "week": 7,
@@ -1417,7 +1417,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.134Z"
     },
     {
       "week": 8,
@@ -1465,7 +1465,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.134Z"
     },
     {
       "week": 9,
@@ -1513,7 +1513,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.134Z"
     },
     {
       "week": 10,
@@ -1561,7 +1561,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.134Z"
     },
     {
       "week": 11,
@@ -1609,7 +1609,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.134Z"
     },
     {
       "week": 12,
@@ -1657,7 +1657,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.134Z"
     },
     {
       "week": 13,
@@ -1705,7 +1705,7 @@
           "winner": "AWAY"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.134Z"
     },
     {
       "week": 14,
@@ -1753,7 +1753,7 @@
           "winner": "HOME"
         }
       ],
-      "capturedAt": "2026-12-22T08:34:18.188Z"
+      "capturedAt": "2026-12-23T08:34:18.134Z"
     }
   ],
   "live": {
@@ -1797,7 +1797,7 @@
       }
     ],
     "note": "Os confrontos dessa semana ainda não começaram.",
-    "updatedAt": "2026-12-22T08:34:18.188Z"
+    "updatedAt": "2026-12-23T08:34:18.134Z"
   },
   "rosters": {
     "1": [
@@ -1841,7 +1841,7 @@
         "name": "Colston Loveland",
         "pos": "TE",
         "proTeam": "CHI",
-        "injury": "OUT"
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Vikings D/ST",
@@ -2049,7 +2049,7 @@
         "name": "Dallas Goedert",
         "pos": "TE",
         "proTeam": "PHI",
-        "injury": "OUT"
+        "injury": ""
       },
       {
         "name": "Tank Dell",
@@ -2069,7 +2069,7 @@
         "name": "Stefon Diggs",
         "pos": "WR",
         "proTeam": "WSH",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Jared Goff",
@@ -2117,7 +2117,7 @@
         "name": "Quinshon Judkins",
         "pos": "RB",
         "proTeam": "CLE",
-        "injury": "OUT"
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "RJ Harvey",
@@ -2129,7 +2129,7 @@
         "name": "Antonio Williams",
         "pos": "WR",
         "proTeam": "WSH",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Sam Darnold",
@@ -2203,7 +2203,7 @@
         "name": "Samaje Perine",
         "pos": "RB",
         "proTeam": "CIN",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Xavier Worthy",
@@ -2265,7 +2265,7 @@
         "name": "Rashod Bateman",
         "pos": "WR",
         "proTeam": "BAL",
-        "injury": ""
+        "injury": "OUT"
       },
       {
         "name": "Keenan Allen",
@@ -2339,7 +2339,7 @@
         "name": "Bucky Irving",
         "pos": "RB",
         "proTeam": "TB",
-        "injury": "OUT"
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Patrick Mahomes",
@@ -2387,7 +2387,7 @@
         "name": "Xavier Hutchinson",
         "pos": "WR",
         "proTeam": "HOU",
-        "injury": "QUESTIONABLE"
+        "injury": ""
       },
       {
         "name": "Eagles D/ST",
@@ -2505,7 +2505,7 @@
         "name": "Ollie Gordon II",
         "pos": "RB",
         "proTeam": "MIA",
-        "injury": "OUT"
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Jordan Mason",
@@ -2565,7 +2565,7 @@
         "name": "Trevor Lawrence",
         "pos": "QB",
         "proTeam": "JAX",
-        "injury": "OUT"
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Kaytron Allen",
@@ -2651,7 +2651,7 @@
         "name": "T.J. Hockenson",
         "pos": "TE",
         "proTeam": "MIN",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "J.J. McCarthy",
@@ -2683,13 +2683,13 @@
         "name": "DeVonta Smith",
         "pos": "WR",
         "proTeam": "PHI",
-        "injury": "QUESTIONABLE"
+        "injury": ""
       },
       {
         "name": "Christian Watson",
         "pos": "WR",
         "proTeam": "GB",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Dak Prescott",
@@ -2707,7 +2707,7 @@
         "name": "Aaron Jones Sr.",
         "pos": "RB",
         "proTeam": "MIN",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Isaiah Likely",
@@ -2763,7 +2763,7 @@
         "name": "Joe Burrow",
         "pos": "QB",
         "proTeam": "CIN",
-        "injury": ""
+        "injury": "QUESTIONABLE"
       },
       {
         "name": "Deebo Samuel Sr.",
@@ -3737,6 +3737,6 @@
         }
       }
     ],
-    "updatedAt": "2026-12-22T08:34:18.232Z"
+    "updatedAt": "2026-12-23T08:34:18.173Z"
   }
 }
